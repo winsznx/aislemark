@@ -284,7 +284,7 @@ export class ShareService {
       const line = premiumLine(bestCost.premiumPct / 100);
       headline = market.open
         ? `${best!.symbol} is ${line}`
-        : `Market closed: last real price ${fmtUsd(reference.price)}, ${best!.symbol} at ${fmtUsd(bestCost.executablePrice)} (${bestCost.premiumPct >= 0 ? '+' : ''}${bestCost.premiumPct.toFixed(1)}%)`;
+        : `Market closed: real share ${fmtUsd(reference.price)} ${reference.source === 'perp-index' ? 'on 24/7 perps' : 'by fallback'}, ${best!.symbol} at ${fmtUsd(bestCost.executablePrice)} (${bestCost.premiumPct >= 0 ? '+' : ''}${bestCost.premiumPct.toFixed(1)}%)`;
     }
 
     return {
