@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls", "delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aislemark.app",
+      "sha256_cert_fingerprints": ["A2:31:AA:9A:9A:CF:A4:31:03:87:EB:EC:DE:FA:A5:6B:8F:8E:F1:A5:5F:88:5A:BC:97:0B:FD:21:4C:44:D1:24"]
+    }
+  }
+]
