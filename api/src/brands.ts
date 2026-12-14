@@ -100,7 +100,8 @@ export function matchProduct(input: MatchInput): BrandMatch | null {
     const hit = findIn(input.brandOwner);
     if (hit) return { owner: hit.owner, brand: hit.brand, matchedOn: 'brand-owner', matchedText: input.brandOwner };
   }
-  if (input.productName) {
+  // A product name mentions words like "apple" or "orange" too often to trust when the pack names another brand.
+  if (input.productName && input.brands.length === 0) {
     const hit = findIn(input.productName);
     if (hit) return { owner: hit.owner, brand: hit.brand, matchedOn: 'product-name', matchedText: input.productName };
   }

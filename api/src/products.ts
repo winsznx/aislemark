@@ -50,14 +50,22 @@ function brandList(raw: OffResponse['product']): string[] {
   return [...new Set([...fromField, ...fromTags])];
 }
 
+const RETRY_DELAYS_MS = [600, 1800];
+
+/** Open Facts throttles bursts with 429 and 503; those are retried, a 404 means the product is unknown. */
 async function lookupOne(barcode: string, host: string): Promise<OffResponse | null> {
-  const response = await fetch(`https://${host}/api/v2/product/${barcode}.json?fields=${FIELDS}`, {
-    headers: { 'user-agent': USER_AGENT, accept: 'application/json' },
-    signal: AbortSignal.timeout(10_000),
-  });
-  if (response.status === 404) return { status: 0 };
-  if (!response.ok) throw new Error(`${host} answered ${response.status}`);
-  return (await response.json()) as OffResponse;
+  for (let attempt = 0; ; attempt++) {
+    const response = await fetch(`https://${host}/api/v2/product/${barcode}.json?fields=${FIELDS}`, {
+      headers: { 'user-agent': USER_AGENT, accept: 'application/json' },
+      signal: AbortSignal.timeout(10_000),
+    });
+    if (response.status === 404) return { status: 0 };
+    if (response.ok) return (await response.json()) as OffResponse;
+    const retryable = response.status === 429 || response.status >= 500;
+    const delay = RETRY_DELAYS_MS[attempt];
+    if (!retryable || delay === undefined) throw new Error(`${host} answered ${response.status}`);
+    await Bun.sleep(delay);
+  }
 }
 
 /** Looks a barcode up across the Open Facts databases, food first. Null when none knows it. */

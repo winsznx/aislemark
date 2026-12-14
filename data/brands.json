@@ -585,6 +585,24 @@
       "listed": "us",
       "brandListUrl": "https://www.bat.com/our-brands",
       "brandListFetched": false
+    },
+    {
+      "id": "beiersdorf",
+      "name": "Beiersdorf",
+      "ticker": null,
+      "rwaId": null,
+      "listed": "non-us",
+      "brandListUrl": "https://www.beiersdorf.com/brands",
+      "brandListFetched": false
+    },
+    {
+      "id": "pernod-ricard",
+      "name": "Pernod Ricard",
+      "ticker": null,
+      "rwaId": null,
+      "listed": "non-us",
+      "brandListUrl": "https://www.pernod-ricard.com/en/our-brands",
+      "brandListFetched": false
     }
   ],
   "brands": [
@@ -4049,6 +4067,90 @@
       "category": "tobacco",
       "verified": false,
       "note": "bat.com returned 403."
+    },
+    {
+      "brand": "Nivea",
+      "aliases": [
+        "nivea men",
+        "nivea soft",
+        "nivea creme"
+      ],
+      "ownerId": "beiersdorf",
+      "category": "personal care",
+      "verified": false,
+      "note": "Beiersdorf AG is listed in Frankfurt only. Added after the hit-rate run found Nivea unmatched."
+    },
+    {
+      "brand": "Eucerin",
+      "aliases": [],
+      "ownerId": "beiersdorf",
+      "category": "personal care",
+      "verified": false,
+      "note": "Beiersdorf AG is listed in Frankfurt only. Added after the hit-rate run found Nivea unmatched."
+    },
+    {
+      "brand": "Labello",
+      "aliases": [],
+      "ownerId": "beiersdorf",
+      "category": "personal care",
+      "verified": false,
+      "note": "Beiersdorf AG is listed in Frankfurt only. Added after the hit-rate run found Nivea unmatched."
+    },
+    {
+      "brand": "Jameson",
+      "aliases": [
+        "jameson irish whiskey"
+      ],
+      "ownerId": "pernod-ricard",
+      "category": "spirits",
+      "verified": false,
+      "note": "Pernod Ricard SA is listed in Paris only. Added after the hit-rate run found Jameson unmatched."
+    },
+    {
+      "brand": "Absolut",
+      "aliases": [
+        "absolut vodka"
+      ],
+      "ownerId": "pernod-ricard",
+      "category": "spirits",
+      "verified": false,
+      "note": "Pernod Ricard SA is listed in Paris only. Added after the hit-rate run found Jameson unmatched."
+    },
+    {
+      "brand": "Chivas Regal",
+      "aliases": [
+        "chivas"
+      ],
+      "ownerId": "pernod-ricard",
+      "category": "spirits",
+      "verified": false,
+      "note": "Pernod Ricard SA is listed in Paris only. Added after the hit-rate run found Jameson unmatched."
+    },
+    {
+      "brand": "Martell",
+      "aliases": [],
+      "ownerId": "pernod-ricard",
+      "category": "spirits",
+      "verified": false,
+      "note": "Pernod Ricard SA is listed in Paris only. Added after the hit-rate run found Jameson unmatched."
+    },
+    {
+      "brand": "Beefeater",
+      "aliases": [],
+      "ownerId": "pernod-ricard",
+      "category": "spirits",
+      "verified": false,
+      "note": "Pernod Ricard SA is listed in Paris only. Added after the hit-rate run found Jameson unmatched."
+    },
+    {
+      "brand": "Ballantine's",
+      "aliases": [
+        "ballantines"
+      ],
+      "ownerId": "pernod-ricard",
+      "category": "spirits",
+      "verified": false,
+      "note": "Pernod Ricard SA is listed in Paris only. Added after the hit-rate run found Jameson unmatched."
     }
   ]
 }
