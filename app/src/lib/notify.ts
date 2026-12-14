@@ -56,7 +56,7 @@ export async function remindAtOpen(nextOpenIso: string, reminder: OpenReminder):
   await Notifications.scheduleNotificationAsync({
     content: {
       title: `${reminder.ticker} is trading in New York now`,
-      body: `The market just opened. Check the price on your ${reminder.productName} and buy at the open.`,
+      body: `The market just opened. Tap to see ${reminder.ticker} against the real share before you buy.`,
       data: { ...reminder },
     },
     trigger: { type: Notifications.SchedulableTriggerInputTypes.DATE, date: new Date(nextOpenIso), channelId: CHANNEL },
