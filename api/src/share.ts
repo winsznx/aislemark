@@ -284,7 +284,7 @@ export class ShareService {
       const line = premiumLine(bestCost.premiumPct / 100);
       headline = market.open
         ? `${best!.symbol} is ${line}`
-        : `Market closed: real share ${fmtUsd(reference.price)} ${reference.source === 'perp-index' ? 'on 24/7 perps' : 'by fallback'}, ${best!.symbol} at ${fmtUsd(bestCost.executablePrice)} (${bestCost.premiumPct >= 0 ? '+' : ''}${bestCost.premiumPct.toFixed(1)}%)`;
+        : `Market closed: real share ${fmtUsd(reference.price)} ${reference.source === 'perp-index' ? 'on 24/7 perps' : 'by fallback'}. $${QUOTE_SIZES_USD[0]} of ${best!.symbol} costs ${fmtUsd(bestCost.executablePrice)} each (${bestCost.premiumPct >= 0 ? '+' : ''}${bestCost.premiumPct.toFixed(1)}%)`;
     }
 
     return {
@@ -405,7 +405,7 @@ export class ShareService {
       `/coins/${encodeURIComponent(token.id)}/market_chart?vs_currency=usd&days=${days}`,
       TTL.chart,
     );
-    return { points: result.data.prices, series: `${token.symbol.toUpperCase()} price`, stale: result.stale, attribution: ATTRIBUTION };
+    return { points: result.data.prices, series: `${displaySymbol(token.symbol, token.issuer_details?.id ?? '')} price`, stale: result.stale, attribution: ATTRIBUTION };
   }
 
   /** Live onchain prices for the share screen's 20-second refresh. */
