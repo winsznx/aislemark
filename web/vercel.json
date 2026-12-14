@@ -1,12 +1,11 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
-  "rewrites": [{ "source": "/api/:path*", "destination": "http://158.220.85.120:8801/:path*" }],
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "http://158.220.85.120:8801/:path*" },
+    { "source": "/.well-known/assetlinks.json", "destination": "http://158.220.85.120:8801/.well-known/assetlinks.json" }
+  ],
   "headers": [
-    {
-      "source": "/.well-known/assetlinks.json",
-      "headers": [{ "key": "Content-Type", "value": "application/json" }]
-    },
     {
       "source": "/aislemark.apk",
       "headers": [

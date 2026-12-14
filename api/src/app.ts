@@ -2,6 +2,7 @@ import { Hono } from 'hono';
 import { cors } from 'hono/cors';
 import { marketStatus } from '../../shared/nyse';
 import { aisleHoldings } from './aisle';
+import ASSET_LINKS from './assetlinks.json';
 import { BRAND_TABLE_STATS, type BrandMatch, matchProduct, type Owner, ownerByRwaId, searchBrands } from './brands';
 import { type Coingecko, PlanError, UpstreamError } from './coingecko';
 import type { Store } from './db';
@@ -78,6 +79,11 @@ export function createApp(deps: Deps): Hono {
   );
 
   app.get('/market', (c) => c.json(marketStatus()));
+
+  // Wallets verify the app against this document and accept only an exact `application/json` type.
+  app.get('/.well-known/assetlinks.json', (c) =>
+    c.body(JSON.stringify(ASSET_LINKS), 200, { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=3600' }),
+  );
 
   app.get('/barcode/:code', async (c) => {
     const barcode = normalizeBarcode(c.req.param('code'));
