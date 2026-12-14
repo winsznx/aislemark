@@ -44,7 +44,7 @@ function Tile({ item, live, onPress, onLongPress }: { item: AisleItem; live: Liv
         )}
         <View style={[styles.badge, change === null ? styles.badgeIdle : change >= 0 ? styles.badgeUp : styles.badgeDown]}>
           <Text style={[styles.badgeText, change !== null && { color: COLORS.paper }]}>
-            {change === null ? (paid ? '…' : 'Scanned') : pct(change)}
+            {change === null ? (paid ? '…' : item.barcode ? 'Scanned' : 'Looked up') : pct(change)}
           </Text>
         </View>
       </View>
@@ -60,7 +60,7 @@ function Tile({ item, live, onPress, onLongPress }: { item: AisleItem; live: Liv
           {held ? `. In wallet: ${held.amount.toFixed(5)}${held.valueUsd !== null ? `, ${usd(held.valueUsd)}` : ''}` : ''}
         </Text>
       ) : (
-        <Text style={styles.detail}>Scanned {new Date(item.scannedAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' })}</Text>
+        <Text style={styles.detail}>{item.barcode ? 'Scanned' : 'Looked up'} {new Date(item.scannedAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' })}</Text>
       )}
     </Pressable>
   );
