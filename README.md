@@ -5,6 +5,7 @@ You're in a Lagos supermarket holding a can of Coke. The company that made it tr
 - Live site and in-browser search: https://aislemark.vercel.app
 - Android APK: https://aislemark.vercel.app/aislemark.apk
 - API: https://aislemark.vercel.app/api/health
+- Source: https://github.com/winsznx/aislemark
 
 | Scan | Who makes this | The share | Buy |
 | --- | --- | --- | --- |
