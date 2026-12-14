@@ -26,15 +26,31 @@ async function ensureChannel(): Promise<void> {
   });
 }
 
-/** Schedules a local notification at the next NYSE open. Returns the Lagos time it will fire, or throws with a plain reason. */
-export async function remindAtOpen(nextOpenIso: string, reminder: OpenReminder): Promise<string> {
+export interface ScheduledReminder {
+  /** Lagos wall-clock time of the open. */
+  at: string;
+  /** False when Android may deliver it late because exact alarms aren't allowed. */
+  exact: boolean;
+}
+
+/** Android 14+ denies exact alarms by default; ask once the user has asked for a reminder. */
+async function allowExactAlarm(): Promise<boolean> {
+  const current = await Notifications.getExactAlarmPermissionsAsync();
+  if (current.granted) return true;
+  const requested = await Notifications.requestExactAlarmPermissionsAsync();
+  return requested.granted;
+}
+
+/** Schedules a local notification at the next NYSE open, or throws with a plain reason. */
+export async function remindAtOpen(nextOpenIso: string, reminder: OpenReminder): Promise<ScheduledReminder> {
   const permission = await Notifications.requestPermissionsAsync();
   if (!permission.granted) throw new Error('Notifications are off for Aislemark. Turn them on in Settings to get the market-open reminder.');
+  const exact = await allowExactAlarm();
   await ensureChannel();
   const existing = await Notifications.getAllScheduledNotificationsAsync();
   await Promise.all(
     existing
-      .filter((n) => (n.content.data as Partial<OpenReminder> | undefined)?.itemId === reminder.itemId)
+      .filter((n) => (n.content.data as Partial<OpenReminder> | undefined)?.rwaId === reminder.rwaId)
       .map((n) => Notifications.cancelScheduledNotificationAsync(n.identifier)),
   );
   await Notifications.scheduleNotificationAsync({
@@ -45,7 +61,7 @@ export async function remindAtOpen(nextOpenIso: string, reminder: OpenReminder):
     },
     trigger: { type: Notifications.SchedulableTriggerInputTypes.DATE, date: new Date(nextOpenIso), channelId: CHANNEL },
   });
-  return lagosTime(nextOpenIso);
+  return { at: lagosTime(nextOpenIso), exact };
 }
 
 export function reminderFrom(response: Notifications.NotificationResponse | null): OpenReminder | null {

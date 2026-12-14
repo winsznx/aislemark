@@ -30,7 +30,7 @@ export function ShareScreen({ rwaId, itemId }: { rwaId: string; itemId: string }
   const [chartError, setChartError] = useState<string | null>(null);
   const [live, setLive] = useState<{ prices: Record<string, number | null>; at: number } | null>(null);
   const [refreshing, setRefreshing] = useState(false);
-  const [reminder, setReminder] = useState<{ kind: 'idle' } | { kind: 'set'; at: string } | { kind: 'error'; message: string }>({ kind: 'idle' });
+  const [reminder, setReminder] = useState<{ kind: 'idle' } | { kind: 'set'; at: string; exact: boolean } | { kind: 'error'; message: string }>({ kind: 'idle' });
 
   const fetchView = useCallback(async () => {
     try {
@@ -92,8 +92,8 @@ export function ShareScreen({ rwaId, itemId }: { rwaId: string; itemId: string }
   const waitForOpen = async () => {
     if (!view.market.nextOpen) return;
     try {
-      const at = await remindAtOpen(view.market.nextOpen, { rwaId, itemId, ticker, productName });
-      setReminder({ kind: 'set', at });
+      const scheduled = await remindAtOpen(view.market.nextOpen, { rwaId, itemId, ticker, productName });
+      setReminder({ kind: 'set', ...scheduled });
     } catch (error) {
       setReminder({ kind: 'error', message: (error as Error).message });
     }
@@ -168,7 +168,11 @@ export function ShareScreen({ rwaId, itemId }: { rwaId: string; itemId: string }
         ) : null}
         {!view.market.open && view.market.nextOpen ? (
           reminder.kind === 'set' ? (
-            <Note tone="good">We'll remind you at {reminder.at} Lagos time, when New York opens.</Note>
+            <Note tone="good">
+              {reminder.exact
+                ? `We'll remind you at ${reminder.at} Lagos time, when New York opens.`
+                : `We'll remind you around ${reminder.at} Lagos time. Android may send it up to an hour late unless you allow Alarms & reminders for Aislemark in Settings.`}
+            </Note>
           ) : (
             <>
               <Button
