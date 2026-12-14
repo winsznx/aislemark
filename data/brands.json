@@ -1,0 +1,4054 @@
+{
+  "checkedOn": "2026-12-14",
+  "owners": [
+    {
+      "id": "coca-cola-company",
+      "name": "The Coca-Cola Company",
+      "ticker": "KO",
+      "rwaId": "coca-cola",
+      "listed": "us",
+      "brandListUrl": "https://www.coca-colacompany.com/brands",
+      "brandListFetched": true
+    },
+    {
+      "id": "pepsico",
+      "name": "PepsiCo",
+      "ticker": "PEP",
+      "rwaId": "pepsico",
+      "listed": "us",
+      "brandListUrl": "https://www.pepsico.com/brands",
+      "brandListFetched": true
+    },
+    {
+      "id": "mondelez",
+      "name": "Mondelez International",
+      "ticker": "MDLZ",
+      "rwaId": "mondelez-international",
+      "listed": "us",
+      "brandListUrl": "https://www.mondelezinternational.com/our-brands/",
+      "brandListFetched": true
+    },
+    {
+      "id": "procter-gamble",
+      "name": "Procter & Gamble",
+      "ticker": "PG",
+      "rwaId": "procter-gamble",
+      "listed": "us",
+      "brandListUrl": "https://us.pg.com/brands/",
+      "brandListFetched": true
+    },
+    {
+      "id": "unilever",
+      "name": "Unilever",
+      "ticker": "UL",
+      "rwaId": "unilever",
+      "listed": "us",
+      "brandListUrl": "https://www.unilever.com/brands/",
+      "brandListFetched": false
+    },
+    {
+      "id": "magnum-ice-cream-company",
+      "name": "The Magnum Ice Cream Company",
+      "ticker": "MICC",
+      "rwaId": "magnum-ice-cream",
+      "listed": "us",
+      "brandListUrl": "https://corporate.magnumicecream.com/en/investors/demerger-information.html",
+      "brandListFetched": false
+    },
+    {
+      "id": "colgate-palmolive",
+      "name": "Colgate-Palmolive",
+      "ticker": "CL",
+      "rwaId": "colgate-palmolive",
+      "listed": "us",
+      "brandListUrl": "https://www.colgatepalmolive.com/en-us/brands",
+      "brandListFetched": true
+    },
+    {
+      "id": "kimberly-clark",
+      "name": "Kimberly-Clark",
+      "ticker": "KMB",
+      "rwaId": "kimberly-clark",
+      "listed": "us",
+      "brandListUrl": "https://www.kimberly-clark.com/en-us/brands",
+      "brandListFetched": false
+    },
+    {
+      "id": "johnson-johnson",
+      "name": "Johnson & Johnson",
+      "ticker": "JNJ",
+      "rwaId": "johnson-johnson",
+      "listed": "us",
+      "brandListUrl": "https://www.jnj.com/media-center/press-releases/johnson-johnson-receives-ce-marking-for-acuvue-oasys-max-reusable-contact-lenses",
+      "brandListFetched": false
+    },
+    {
+      "id": "keurig-dr-pepper",
+      "name": "Keurig Dr Pepper",
+      "ticker": "KDP",
+      "rwaId": "keurig-dr-pepper",
+      "listed": "us",
+      "brandListUrl": "https://www.keurigdrpepper.com/brands/",
+      "brandListFetched": true
+    },
+    {
+      "id": "hershey",
+      "name": "The Hershey Company",
+      "ticker": "HSY",
+      "rwaId": "the-hershey",
+      "listed": "us",
+      "brandListUrl": "https://www.thehersheycompany.com/en_us/home/brands.html",
+      "brandListFetched": true
+    },
+    {
+      "id": "general-mills",
+      "name": "General Mills",
+      "ticker": "GIS",
+      "rwaId": "general-mills",
+      "listed": "us",
+      "brandListUrl": "https://www.generalmills.com/food-we-make/brands",
+      "brandListFetched": true
+    },
+    {
+      "id": "kraft-heinz",
+      "name": "The Kraft Heinz Company",
+      "ticker": "KHC",
+      "rwaId": "the-kraft-heinz",
+      "listed": "us",
+      "brandListUrl": "https://www.kraftheinzcompany.com/brands.html",
+      "brandListFetched": true
+    },
+    {
+      "id": "campbells",
+      "name": "The Campbell's Company",
+      "ticker": "CPB",
+      "rwaId": null,
+      "listed": "us",
+      "brandListUrl": "https://www.thecampbellscompany.com/our-food/",
+      "brandListFetched": true
+    },
+    {
+      "id": "conagra",
+      "name": "Conagra Brands",
+      "ticker": "CAG",
+      "rwaId": null,
+      "listed": "us",
+      "brandListUrl": "https://www.conagrabrands.com/our-brands",
+      "brandListFetched": false
+    },
+    {
+      "id": "hormel",
+      "name": "Hormel Foods",
+      "ticker": "HRL",
+      "rwaId": "hormel-foods-corporation",
+      "listed": "us",
+      "brandListUrl": "https://www.hormelfoods.com/brands/",
+      "brandListFetched": true
+    },
+    {
+      "id": "monster-beverage",
+      "name": "Monster Beverage",
+      "ticker": "MNST",
+      "rwaId": "monster",
+      "listed": "us",
+      "brandListUrl": "https://www.monsterbevcorp.com/brands",
+      "brandListFetched": false
+    },
+    {
+      "id": "molson-coors",
+      "name": "Molson Coors Beverage Company",
+      "ticker": "TAP",
+      "rwaId": "molson-coors-beverage",
+      "listed": "us",
+      "brandListUrl": "https://www.molsoncoors.com/brands",
+      "brandListFetched": false
+    },
+    {
+      "id": "ab-inbev",
+      "name": "Anheuser-Busch InBev",
+      "ticker": "BUD",
+      "rwaId": "anheuser-busch-inbev-sa",
+      "listed": "us",
+      "brandListUrl": "https://www.ab-inbev.com/our-brands/",
+      "brandListFetched": true
+    },
+    {
+      "id": "diageo",
+      "name": "Diageo",
+      "ticker": "DEO",
+      "rwaId": "diageo-plc",
+      "listed": "us",
+      "brandListUrl": "https://www.diageo.com/en/our-brands",
+      "brandListFetched": true
+    },
+    {
+      "id": "estee-lauder",
+      "name": "The Estée Lauder Companies",
+      "ticker": "EL",
+      "rwaId": "the-estee-lauder-companies",
+      "listed": "us",
+      "brandListUrl": "https://www.elcompanies.com/en/our-brands",
+      "brandListFetched": true
+    },
+    {
+      "id": "coty",
+      "name": "Coty",
+      "ticker": "COTY",
+      "rwaId": null,
+      "listed": "us",
+      "brandListUrl": "https://www.coty.com/brands",
+      "brandListFetched": true
+    },
+    {
+      "id": "church-dwight",
+      "name": "Church & Dwight",
+      "ticker": "CHD",
+      "rwaId": "church-dwight",
+      "listed": "us",
+      "brandListUrl": "https://churchdwight.com/brands/",
+      "brandListFetched": false
+    },
+    {
+      "id": "clorox",
+      "name": "The Clorox Company",
+      "ticker": "CLX",
+      "rwaId": "clorox",
+      "listed": "us",
+      "brandListUrl": "https://www.thecloroxcompany.com/brands/",
+      "brandListFetched": true
+    },
+    {
+      "id": "haleon",
+      "name": "Haleon",
+      "ticker": "HLN",
+      "rwaId": "haleon-plc",
+      "listed": "us",
+      "brandListUrl": "https://www.haleon.com/our-brands",
+      "brandListFetched": false
+    },
+    {
+      "id": "reckitt",
+      "name": "Reckitt Benckiser Group",
+      "ticker": null,
+      "rwaId": null,
+      "listed": "non-us",
+      "brandListUrl": "https://www.reckitt.com/our-brands/",
+      "brandListFetched": true
+    },
+    {
+      "id": "nestle",
+      "name": "Nestlé",
+      "ticker": null,
+      "rwaId": null,
+      "listed": "non-us",
+      "brandListUrl": "https://www.nestle.com/brands",
+      "brandListFetched": false
+    },
+    {
+      "id": "danone",
+      "name": "Danone",
+      "ticker": null,
+      "rwaId": null,
+      "listed": "non-us",
+      "brandListUrl": "https://www.danone.com/brands.html",
+      "brandListFetched": true
+    },
+    {
+      "id": "heineken",
+      "name": "Heineken",
+      "ticker": null,
+      "rwaId": null,
+      "listed": "non-us",
+      "brandListUrl": "https://www.theheinekencompany.com/our-brands",
+      "brandListFetched": true
+    },
+    {
+      "id": "mars",
+      "name": "Mars, Incorporated",
+      "ticker": null,
+      "rwaId": null,
+      "listed": "private",
+      "brandListUrl": "https://www.mars.com/our-brands",
+      "brandListFetched": true
+    },
+    {
+      "id": "ferrero",
+      "name": "Ferrero Group",
+      "ticker": null,
+      "rwaId": null,
+      "listed": "private",
+      "brandListUrl": "https://www.ferrero.com/us/en/our-brands/all-brands",
+      "brandListFetched": true
+    },
+    {
+      "id": "frieslandcampina",
+      "name": "Royal FrieslandCampina",
+      "ticker": null,
+      "rwaId": null,
+      "listed": "private",
+      "brandListUrl": "https://www.frieslandcampina.com/brands/",
+      "brandListFetched": true
+    },
+    {
+      "id": "arla-foods",
+      "name": "Arla Foods",
+      "ticker": null,
+      "rwaId": null,
+      "listed": "private",
+      "brandListUrl": "https://www.arla.com/all-our-brands/",
+      "brandListFetched": true
+    },
+    {
+      "id": "lipton-teas-and-infusions",
+      "name": "LIPTON Teas and Infusions",
+      "ticker": null,
+      "rwaId": null,
+      "listed": "private",
+      "brandListUrl": "https://liptonteas.com/our-brands/portfolio",
+      "brandListFetched": false
+    },
+    {
+      "id": "indofood-cbp",
+      "name": "PT Indofood CBP Sukses Makmur",
+      "ticker": null,
+      "rwaId": null,
+      "listed": "non-us",
+      "brandListUrl": "https://www.indofoodcbp.com/",
+      "brandListFetched": false
+    },
+    {
+      "id": "dangote-sugar",
+      "name": "Dangote Sugar Refinery",
+      "ticker": null,
+      "rwaId": null,
+      "listed": "non-us",
+      "brandListUrl": "https://sugar.dangote.com/our-products/",
+      "brandListFetched": true
+    },
+    {
+      "id": "flour-mills-of-nigeria",
+      "name": "Flour Mills of Nigeria",
+      "ticker": null,
+      "rwaId": null,
+      "listed": "non-us",
+      "brandListUrl": "https://www.fmnplc.com/",
+      "brandListFetched": false
+    },
+    {
+      "id": "uac-of-nigeria",
+      "name": "UAC of Nigeria",
+      "ticker": null,
+      "rwaId": null,
+      "listed": "non-us",
+      "brandListUrl": "https://www.uacnplc.com/portfolio/",
+      "brandListFetched": true
+    },
+    {
+      "id": "promasidor",
+      "name": "Promasidor Holdings",
+      "ticker": null,
+      "rwaId": null,
+      "listed": "private",
+      "brandListUrl": "https://www.promasidor.com/brands/",
+      "brandListFetched": true
+    },
+    {
+      "id": "pz-cussons",
+      "name": "PZ Cussons",
+      "ticker": null,
+      "rwaId": null,
+      "listed": "non-us",
+      "brandListUrl": "https://www.pzcussons.com/our-brands/",
+      "brandListFetched": true
+    },
+    {
+      "id": "loreal",
+      "name": "L'Oréal",
+      "ticker": null,
+      "rwaId": null,
+      "listed": "non-us",
+      "brandListUrl": "https://www.loreal.com/en/brands/",
+      "brandListFetched": true
+    },
+    {
+      "id": "samsung-electronics",
+      "name": "Samsung Electronics",
+      "ticker": null,
+      "rwaId": null,
+      "listed": "non-us",
+      "brandListUrl": "https://www.samsung.com/africa_en/offer/nigeria-galaxy-s25series-preorder",
+      "brandListFetched": false
+    },
+    {
+      "id": "adidas",
+      "name": "adidas AG",
+      "ticker": null,
+      "rwaId": null,
+      "listed": "non-us",
+      "brandListUrl": "https://report.adidas-group.com/2021/en/group-management-report-our-company/global-brands.html",
+      "brandListFetched": false
+    },
+    {
+      "id": "sony",
+      "name": "Sony Group",
+      "ticker": "SONY",
+      "rwaId": "sony-group",
+      "listed": "us",
+      "brandListUrl": "https://www.sony.com/en/",
+      "brandListFetched": false
+    },
+    {
+      "id": "philips",
+      "name": "Koninklijke Philips",
+      "ticker": "PHG",
+      "rwaId": "koninklijke-philips-nv",
+      "listed": "us",
+      "brandListUrl": "https://www.philips.com/a-w/about/brands.html",
+      "brandListFetched": true
+    },
+    {
+      "id": "toyota",
+      "name": "Toyota Motor",
+      "ticker": "TM",
+      "rwaId": "toyota",
+      "listed": "us",
+      "brandListUrl": "https://global.toyota/en/company/profile/",
+      "brandListFetched": true
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "ticker": "AAPL",
+      "rwaId": "apple",
+      "listed": "us",
+      "brandListUrl": "https://www.apple.com/",
+      "brandListFetched": true
+    },
+    {
+      "id": "nike",
+      "name": "Nike",
+      "ticker": "NKE",
+      "rwaId": "nike",
+      "listed": "us",
+      "brandListUrl": "https://about.nike.com/en",
+      "brandListFetched": true
+    },
+    {
+      "id": "mcdonalds",
+      "name": "McDonald's",
+      "ticker": "MCD",
+      "rwaId": "mcdonald-s",
+      "listed": "us",
+      "brandListUrl": "https://corporate.mcdonalds.com/corpmcd/our-company.html",
+      "brandListFetched": false
+    },
+    {
+      "id": "starbucks",
+      "name": "Starbucks",
+      "ticker": "SBUX",
+      "rwaId": "starbucks",
+      "listed": "us",
+      "brandListUrl": "https://about.starbucks.com/",
+      "brandListFetched": false
+    },
+    {
+      "id": "walmart",
+      "name": "Walmart",
+      "ticker": "WMT",
+      "rwaId": "walmart",
+      "listed": "us",
+      "brandListUrl": "https://corporate.walmart.com/about",
+      "brandListFetched": true
+    },
+    {
+      "id": "costco",
+      "name": "Costco Wholesale",
+      "ticker": "COST",
+      "rwaId": "costco",
+      "listed": "us",
+      "brandListUrl": "https://www.costco.ca/kirkland-signature.html",
+      "brandListFetched": false
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon",
+      "ticker": "AMZN",
+      "rwaId": "amazon",
+      "listed": "us",
+      "brandListUrl": "https://www.aboutamazon.com/what-we-do/devices-services",
+      "brandListFetched": true
+    },
+    {
+      "id": "alphabet",
+      "name": "Alphabet",
+      "ticker": "GOOGL",
+      "rwaId": "alphabet-class-a",
+      "listed": "us",
+      "brandListUrl": "https://about.google/products/",
+      "brandListFetched": true
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft",
+      "ticker": "MSFT",
+      "rwaId": "microsoft",
+      "listed": "us",
+      "brandListUrl": "https://www.microsoft.com/en-us/",
+      "brandListFetched": true
+    },
+    {
+      "id": "meta",
+      "name": "Meta Platforms",
+      "ticker": "META",
+      "rwaId": "meta-platforms",
+      "listed": "us",
+      "brandListUrl": "https://www.meta.com/technologies/",
+      "brandListFetched": true
+    },
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "ticker": "NFLX",
+      "rwaId": "netflix",
+      "listed": "us",
+      "brandListUrl": "https://about.netflix.com/en",
+      "brandListFetched": true
+    },
+    {
+      "id": "disney",
+      "name": "The Walt Disney Company",
+      "ticker": "DIS",
+      "rwaId": "disney",
+      "listed": "us",
+      "brandListUrl": "https://thewaltdisneycompany.com/about/",
+      "brandListFetched": true
+    },
+    {
+      "id": "tesla",
+      "name": "Tesla",
+      "ticker": "TSLA",
+      "rwaId": "tesla",
+      "listed": "us",
+      "brandListUrl": "https://www.tesla.com/",
+      "brandListFetched": false
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA",
+      "ticker": "NVDA",
+      "rwaId": "nvidia",
+      "listed": "us",
+      "brandListUrl": "https://www.nvidia.com/en-us/geforce/",
+      "brandListFetched": true
+    },
+    {
+      "id": "abbott",
+      "name": "Abbott Laboratories",
+      "ticker": "ABT",
+      "rwaId": "abbott",
+      "listed": "us",
+      "brandListUrl": "https://www.abbott.com/products.html",
+      "brandListFetched": true
+    },
+    {
+      "id": "pfizer",
+      "name": "Pfizer",
+      "ticker": "PFE",
+      "rwaId": "pfizer",
+      "listed": "us",
+      "brandListUrl": "https://www.pfizer.com/products/product-list",
+      "brandListFetched": false
+    },
+    {
+      "id": "philip-morris",
+      "name": "Philip Morris International",
+      "ticker": "PM",
+      "rwaId": "philip-morris",
+      "listed": "us",
+      "brandListUrl": "https://www.pmi.com/who-we-are/building-leading-brands",
+      "brandListFetched": true
+    },
+    {
+      "id": "altria",
+      "name": "Altria Group",
+      "ticker": "MO",
+      "rwaId": "altria",
+      "listed": "us",
+      "brandListUrl": "https://www.altria.com/en/about-altria/our-companies",
+      "brandListFetched": true
+    },
+    {
+      "id": "bat",
+      "name": "British American Tobacco",
+      "ticker": "BTI",
+      "rwaId": "british-american-tobacco",
+      "listed": "us",
+      "brandListUrl": "https://www.bat.com/our-brands",
+      "brandListFetched": false
+    }
+  ],
+  "brands": [
+    {
+      "brand": "Coca-Cola",
+      "aliases": [
+        "coca cola",
+        "coke",
+        "coca-cola original taste",
+        "coca cola original"
+      ],
+      "ownerId": "coca-cola-company",
+      "category": "drinks",
+      "verified": true,
+      "note": "Bottled in Nigeria by Nigerian Bottling Company (Coca-Cola HBC)."
+    },
+    {
+      "brand": "Coca-Cola Zero Sugar",
+      "aliases": [
+        "coke zero",
+        "coca-cola zero",
+        "coca cola zero",
+        "coca cola zero sugar"
+      ],
+      "ownerId": "coca-cola-company",
+      "category": "drinks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Diet Coke",
+      "aliases": [
+        "coca-cola light",
+        "coca cola light",
+        "coke light"
+      ],
+      "ownerId": "coca-cola-company",
+      "category": "drinks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Fanta",
+      "aliases": [
+        "fanta orange"
+      ],
+      "ownerId": "coca-cola-company",
+      "category": "drinks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Sprite",
+      "aliases": [
+        "sprite zero"
+      ],
+      "ownerId": "coca-cola-company",
+      "category": "drinks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Schweppes",
+      "aliases": [],
+      "ownerId": "coca-cola-company",
+      "category": "drinks",
+      "verified": false,
+      "note": "In Nigeria and most of Africa the brand belongs to Coca-Cola (made by Nigerian Bottling Company). Ownership differs by country: Keurig Dr Pepper in the US, Suntory in continental Europe, Asahi in Australia."
+    },
+    {
+      "brand": "Five Alive",
+      "aliases": [
+        "5 alive"
+      ],
+      "ownerId": "coca-cola-company",
+      "category": "drinks",
+      "verified": false,
+      "note": "Coca-Cola juice brand; not on coca-colacompany.com/brands."
+    },
+    {
+      "brand": "Minute Maid",
+      "aliases": [
+        "minute maid pulpy"
+      ],
+      "ownerId": "coca-cola-company",
+      "category": "drinks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Powerade",
+      "aliases": [],
+      "ownerId": "coca-cola-company",
+      "category": "drinks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Dasani",
+      "aliases": [],
+      "ownerId": "coca-cola-company",
+      "category": "drinks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "smartwater",
+      "aliases": [
+        "smart water",
+        "glaceau smartwater"
+      ],
+      "ownerId": "coca-cola-company",
+      "category": "drinks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Fuze Tea",
+      "aliases": [
+        "fuze",
+        "fuzetea"
+      ],
+      "ownerId": "coca-cola-company",
+      "category": "drinks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Costa Coffee",
+      "aliases": [
+        "costa"
+      ],
+      "ownerId": "coca-cola-company",
+      "category": "drinks",
+      "verified": true,
+      "note": "Coca-Cola was again reported (Oct 2026) to be exploring a sale of Costa; no deal found, still Coca-Cola as of Dec 2026."
+    },
+    {
+      "brand": "fairlife",
+      "aliases": [],
+      "ownerId": "coca-cola-company",
+      "category": "drinks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "innocent",
+      "aliases": [
+        "innocent drinks",
+        "innocent smoothies"
+      ],
+      "ownerId": "coca-cola-company",
+      "category": "drinks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Pepsi",
+      "aliases": [
+        "pepsi cola",
+        "pepsi-cola",
+        "pepsi max",
+        "pepsi zero sugar"
+      ],
+      "ownerId": "pepsico",
+      "category": "drinks",
+      "verified": true,
+      "note": "Bottled in Nigeria by Seven-Up Bottling Company under licence."
+    },
+    {
+      "brand": "7UP",
+      "aliases": [
+        "7 up",
+        "7-up",
+        "seven up"
+      ],
+      "ownerId": "pepsico",
+      "category": "drinks",
+      "verified": false,
+      "note": "PepsiCo owns 7UP outside the US (bottled in Nigeria by Seven-Up Bottling Company); in the US 7UP belongs to Keurig Dr Pepper. Not in the part of pepsico.com/brands that rendered (A-G only)."
+    },
+    {
+      "brand": "Mirinda",
+      "aliases": [],
+      "ownerId": "pepsico",
+      "category": "drinks",
+      "verified": false,
+      "note": "Bottled in Nigeria by Seven-Up Bottling Company. Not in the part of pepsico.com/brands that rendered (A-G only)."
+    },
+    {
+      "brand": "Mountain Dew",
+      "aliases": [
+        "mtn dew"
+      ],
+      "ownerId": "pepsico",
+      "category": "drinks",
+      "verified": false,
+      "note": "Not in the part of pepsico.com/brands that rendered (A-G only)."
+    },
+    {
+      "brand": "Sting",
+      "aliases": [
+        "sting energy"
+      ],
+      "ownerId": "pepsico",
+      "category": "drinks",
+      "verified": false,
+      "note": "Not in the part of pepsico.com/brands that rendered (A-G only)."
+    },
+    {
+      "brand": "Aquafina",
+      "aliases": [],
+      "ownerId": "pepsico",
+      "category": "drinks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Gatorade",
+      "aliases": [],
+      "ownerId": "pepsico",
+      "category": "drinks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Lay's",
+      "aliases": [
+        "lays",
+        "lay's classic"
+      ],
+      "ownerId": "pepsico",
+      "category": "snacks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Doritos",
+      "aliases": [],
+      "ownerId": "pepsico",
+      "category": "snacks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Cheetos",
+      "aliases": [],
+      "ownerId": "pepsico",
+      "category": "snacks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Ruffles",
+      "aliases": [],
+      "ownerId": "pepsico",
+      "category": "snacks",
+      "verified": false,
+      "note": "Not in the part of pepsico.com/brands that rendered (A-G only)."
+    },
+    {
+      "brand": "Quaker",
+      "aliases": [
+        "quaker oats"
+      ],
+      "ownerId": "pepsico",
+      "category": "food",
+      "verified": false,
+      "note": "Not in the part of pepsico.com/brands that rendered (A-G only)."
+    },
+    {
+      "brand": "Cadbury",
+      "aliases": [
+        "cadbury dairy milk",
+        "dairy milk"
+      ],
+      "ownerId": "mondelez",
+      "category": "confectionery",
+      "verified": true,
+      "note": "In the US, Cadbury chocolate is made under licence by Hershey."
+    },
+    {
+      "brand": "Tom Tom",
+      "aliases": [
+        "cadbury tom tom"
+      ],
+      "ownerId": "mondelez",
+      "category": "confectionery",
+      "verified": false,
+      "note": "Cadbury Nigeria Plc brand; Cadbury Nigeria is majority-owned by Mondelez. Not on the global brand page."
+    },
+    {
+      "brand": "Milka",
+      "aliases": [],
+      "ownerId": "mondelez",
+      "category": "confectionery",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Toblerone",
+      "aliases": [],
+      "ownerId": "mondelez",
+      "category": "confectionery",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Halls",
+      "aliases": [],
+      "ownerId": "mondelez",
+      "category": "confectionery",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Bournvita",
+      "aliases": [
+        "cadbury bournvita"
+      ],
+      "ownerId": "mondelez",
+      "category": "drinks",
+      "verified": true,
+      "note": "Made in Nigeria by Cadbury Nigeria Plc (Mondelez majority-owned)."
+    },
+    {
+      "brand": "Tang",
+      "aliases": [],
+      "ownerId": "mondelez",
+      "category": "drinks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Oreo",
+      "aliases": [],
+      "ownerId": "mondelez",
+      "category": "snacks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Ritz",
+      "aliases": [],
+      "ownerId": "mondelez",
+      "category": "snacks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Chips Ahoy!",
+      "aliases": [
+        "chips ahoy"
+      ],
+      "ownerId": "mondelez",
+      "category": "snacks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "belVita",
+      "aliases": [],
+      "ownerId": "mondelez",
+      "category": "snacks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "TUC",
+      "aliases": [],
+      "ownerId": "mondelez",
+      "category": "snacks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Philadelphia",
+      "aliases": [
+        "philadelphia cream cheese"
+      ],
+      "ownerId": "mondelez",
+      "category": "dairy",
+      "verified": true,
+      "note": "Mondelez owns Philadelphia outside the US and Canada; in North America it belongs to Kraft Heinz."
+    },
+    {
+      "brand": "Ariel",
+      "aliases": [],
+      "ownerId": "procter-gamble",
+      "category": "home-care",
+      "verified": true,
+      "note": "P&G moved Nigeria to an import model in 2023; brand still P&G."
+    },
+    {
+      "brand": "Tide",
+      "aliases": [],
+      "ownerId": "procter-gamble",
+      "category": "home-care",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Downy",
+      "aliases": [],
+      "ownerId": "procter-gamble",
+      "category": "home-care",
+      "verified": true,
+      "note": "Sold as Lenor in many markets."
+    },
+    {
+      "brand": "Fairy",
+      "aliases": [],
+      "ownerId": "procter-gamble",
+      "category": "home-care",
+      "verified": false,
+      "note": "P&G dish brand outside North America; not on the US brand page."
+    },
+    {
+      "brand": "Pampers",
+      "aliases": [],
+      "ownerId": "procter-gamble",
+      "category": "baby-care",
+      "verified": true,
+      "note": "P&G moved Nigeria to an import model in 2023; brand still P&G."
+    },
+    {
+      "brand": "Always",
+      "aliases": [],
+      "ownerId": "procter-gamble",
+      "category": "personal-care",
+      "verified": true,
+      "note": "P&G moved Nigeria to an import model in 2023; brand still P&G."
+    },
+    {
+      "brand": "Gillette",
+      "aliases": [
+        "gillette venus"
+      ],
+      "ownerId": "procter-gamble",
+      "category": "personal-care",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Oral-B",
+      "aliases": [
+        "oral b",
+        "oralb"
+      ],
+      "ownerId": "procter-gamble",
+      "category": "personal-care",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Crest",
+      "aliases": [],
+      "ownerId": "procter-gamble",
+      "category": "personal-care",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Head & Shoulders",
+      "aliases": [
+        "head and shoulders",
+        "head&shoulders"
+      ],
+      "ownerId": "procter-gamble",
+      "category": "personal-care",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Pantene",
+      "aliases": [],
+      "ownerId": "procter-gamble",
+      "category": "personal-care",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Old Spice",
+      "aliases": [],
+      "ownerId": "procter-gamble",
+      "category": "personal-care",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Olay",
+      "aliases": [
+        "oil of olay"
+      ],
+      "ownerId": "procter-gamble",
+      "category": "beauty",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Vicks",
+      "aliases": [],
+      "ownerId": "procter-gamble",
+      "category": "health",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Dove",
+      "aliases": [],
+      "ownerId": "unilever",
+      "category": "personal-care",
+      "verified": false,
+      "note": "Unilever personal care. Dove chocolate (US) is a separate Mars brand. unilever.com/brands returned 403 to automated fetch."
+    },
+    {
+      "brand": "Lux",
+      "aliases": [],
+      "ownerId": "unilever",
+      "category": "personal-care",
+      "verified": false,
+      "note": "unilever.com/brands returned 403 to automated fetch."
+    },
+    {
+      "brand": "Lifebuoy",
+      "aliases": [],
+      "ownerId": "unilever",
+      "category": "personal-care",
+      "verified": false,
+      "note": "unilever.com/brands returned 403 to automated fetch."
+    },
+    {
+      "brand": "Vaseline",
+      "aliases": [],
+      "ownerId": "unilever",
+      "category": "personal-care",
+      "verified": false,
+      "note": "unilever.com/brands returned 403 to automated fetch."
+    },
+    {
+      "brand": "Pond's",
+      "aliases": [
+        "ponds"
+      ],
+      "ownerId": "unilever",
+      "category": "personal-care",
+      "verified": false,
+      "note": "unilever.com/brands returned 403 to automated fetch."
+    },
+    {
+      "brand": "Sunsilk",
+      "aliases": [],
+      "ownerId": "unilever",
+      "category": "personal-care",
+      "verified": false,
+      "note": "unilever.com/brands returned 403 to automated fetch."
+    },
+    {
+      "brand": "TRESemmé",
+      "aliases": [
+        "tresemme"
+      ],
+      "ownerId": "unilever",
+      "category": "personal-care",
+      "verified": false,
+      "note": "unilever.com/brands returned 403 to automated fetch."
+    },
+    {
+      "brand": "Axe",
+      "aliases": [
+        "lynx"
+      ],
+      "ownerId": "unilever",
+      "category": "personal-care",
+      "verified": false,
+      "note": "Sold as Lynx in the UK and Ireland. unilever.com/brands returned 403 to automated fetch."
+    },
+    {
+      "brand": "Rexona",
+      "aliases": [
+        "degree",
+        "sure"
+      ],
+      "ownerId": "unilever",
+      "category": "personal-care",
+      "verified": false,
+      "note": "Sold as Degree in the Americas and Sure in the UK. unilever.com/brands returned 403 to automated fetch."
+    },
+    {
+      "brand": "Close-Up",
+      "aliases": [
+        "closeup",
+        "close up"
+      ],
+      "ownerId": "unilever",
+      "category": "personal-care",
+      "verified": false,
+      "note": "Unilever brand in Nigeria and most markets; in the US Close-Up belongs to Church & Dwight. unilever.com/brands returned 403 to automated fetch."
+    },
+    {
+      "brand": "Pepsodent",
+      "aliases": [],
+      "ownerId": "unilever",
+      "category": "personal-care",
+      "verified": false,
+      "note": "Unilever brand in Nigeria and most markets; in the US Pepsodent belongs to Church & Dwight. unilever.com/brands returned 403 to automated fetch."
+    },
+    {
+      "brand": "OMO",
+      "aliases": [],
+      "ownerId": "unilever",
+      "category": "home-care",
+      "verified": false,
+      "note": "unilever.com/brands returned 403 to automated fetch."
+    },
+    {
+      "brand": "Sunlight",
+      "aliases": [],
+      "ownerId": "unilever",
+      "category": "home-care",
+      "verified": false,
+      "note": "Unilever in Nigeria and most markets; in the US the Sunlight name belongs to Henkel. unilever.com/brands returned 403 to automated fetch."
+    },
+    {
+      "brand": "Knorr",
+      "aliases": [
+        "knorr cubes"
+      ],
+      "ownerId": "unilever",
+      "category": "food",
+      "verified": false,
+      "note": "Unilever agreed on 31 Mar 2026 to combine its Foods business with McCormick (MKC); closing expected by mid-2027, so still Unilever as of Dec 2026. unilever.com/brands returned 403 to automated fetch."
+    },
+    {
+      "brand": "Hellmann's",
+      "aliases": [
+        "hellmanns",
+        "best foods"
+      ],
+      "ownerId": "unilever",
+      "category": "food",
+      "verified": false,
+      "note": "Unilever agreed on 31 Mar 2026 to combine its Foods business with McCormick (MKC); closing expected by mid-2027, so still Unilever as of Dec 2026. unilever.com/brands returned 403 to automated fetch."
+    },
+    {
+      "brand": "Magnum",
+      "aliases": [],
+      "ownerId": "magnum-ice-cream-company",
+      "category": "dairy",
+      "verified": false,
+      "note": "Unilever demerged its ice cream business as The Magnum Ice Cream Company on 6-8 Dec 2025 (NYSE: MICC); Unilever kept 19.9%. TMICC brand page returned 403."
+    },
+    {
+      "brand": "Ben & Jerry's",
+      "aliases": [
+        "ben and jerry's",
+        "ben & jerrys",
+        "ben jerry's"
+      ],
+      "ownerId": "magnum-ice-cream-company",
+      "category": "dairy",
+      "verified": false,
+      "note": "Unilever demerged its ice cream business as The Magnum Ice Cream Company on 6-8 Dec 2025 (NYSE: MICC); Unilever kept 19.9%. TMICC brand page returned 403."
+    },
+    {
+      "brand": "Wall's",
+      "aliases": [
+        "walls",
+        "heartbrand"
+      ],
+      "ownerId": "magnum-ice-cream-company",
+      "category": "dairy",
+      "verified": false,
+      "note": "Wall's ice cream. Unilever demerged its ice cream business as The Magnum Ice Cream Company on 6-8 Dec 2025 (NYSE: MICC); Unilever kept 19.9%. TMICC brand page returned 403."
+    },
+    {
+      "brand": "Cornetto",
+      "aliases": [],
+      "ownerId": "magnum-ice-cream-company",
+      "category": "dairy",
+      "verified": false,
+      "note": "Unilever demerged its ice cream business as The Magnum Ice Cream Company on 6-8 Dec 2025 (NYSE: MICC); Unilever kept 19.9%. TMICC brand page returned 403."
+    },
+    {
+      "brand": "Carte d'Or",
+      "aliases": [
+        "carte dor"
+      ],
+      "ownerId": "magnum-ice-cream-company",
+      "category": "dairy",
+      "verified": false,
+      "note": "Unilever demerged its ice cream business as The Magnum Ice Cream Company on 6-8 Dec 2025 (NYSE: MICC); Unilever kept 19.9%. TMICC brand page returned 403."
+    },
+    {
+      "brand": "Colgate",
+      "aliases": [],
+      "ownerId": "colgate-palmolive",
+      "category": "personal-care",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Palmolive",
+      "aliases": [],
+      "ownerId": "colgate-palmolive",
+      "category": "personal-care",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Protex",
+      "aliases": [],
+      "ownerId": "colgate-palmolive",
+      "category": "personal-care",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Speed Stick",
+      "aliases": [
+        "lady speed stick"
+      ],
+      "ownerId": "colgate-palmolive",
+      "category": "personal-care",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Irish Spring",
+      "aliases": [],
+      "ownerId": "colgate-palmolive",
+      "category": "personal-care",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Tom's of Maine",
+      "aliases": [
+        "toms of maine"
+      ],
+      "ownerId": "colgate-palmolive",
+      "category": "personal-care",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "elmex",
+      "aliases": [],
+      "ownerId": "colgate-palmolive",
+      "category": "personal-care",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Hill's",
+      "aliases": [
+        "hill's science diet",
+        "hill's pet nutrition",
+        "hills science diet"
+      ],
+      "ownerId": "colgate-palmolive",
+      "category": "pet-care",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Huggies",
+      "aliases": [],
+      "ownerId": "kimberly-clark",
+      "category": "baby-care",
+      "verified": false,
+      "note": "kimberly-clark.com brand page returned 403."
+    },
+    {
+      "brand": "Johnson's",
+      "aliases": [
+        "johnson's baby",
+        "johnsons baby",
+        "johnson's baby oil"
+      ],
+      "ownerId": "kimberly-clark",
+      "category": "baby-care",
+      "verified": false,
+      "note": "Kenvue brand. Kimberly-Clark completed its Kenvue acquisition on 2 Nov 2026 (KVUE delisted). Listed on kenvue.com/our-brands, which says Kenvue is now part of Kimberly-Clark."
+    },
+    {
+      "brand": "Kleenex",
+      "aliases": [],
+      "ownerId": "kimberly-clark",
+      "category": "personal-care",
+      "verified": false,
+      "note": "Outside North America, Kleenex is licensed to Kimberly-Clark's tissue joint venture with Suzano (closing reported expected 3Q 2026, not confirmed). kimberly-clark.com brand page returned 403."
+    },
+    {
+      "brand": "Kotex",
+      "aliases": [],
+      "ownerId": "kimberly-clark",
+      "category": "personal-care",
+      "verified": false,
+      "note": "Kimberly-Clark agreed to divest Kotex in the European Economic Area as an EU condition of the Kenvue deal. kimberly-clark.com brand page returned 403."
+    },
+    {
+      "brand": "Cottonelle",
+      "aliases": [],
+      "ownerId": "kimberly-clark",
+      "category": "personal-care",
+      "verified": false,
+      "note": "kimberly-clark.com brand page returned 403."
+    },
+    {
+      "brand": "Listerine",
+      "aliases": [],
+      "ownerId": "kimberly-clark",
+      "category": "personal-care",
+      "verified": false,
+      "note": "Kenvue brand. Kimberly-Clark completed its Kenvue acquisition on 2 Nov 2026 (KVUE delisted). Listed on kenvue.com/our-brands, which says Kenvue is now part of Kimberly-Clark."
+    },
+    {
+      "brand": "Neutrogena",
+      "aliases": [],
+      "ownerId": "kimberly-clark",
+      "category": "personal-care",
+      "verified": false,
+      "note": "Kenvue brand. Kimberly-Clark completed its Kenvue acquisition on 2 Nov 2026 (KVUE delisted). Listed on kenvue.com/our-brands, which says Kenvue is now part of Kimberly-Clark."
+    },
+    {
+      "brand": "Aveeno",
+      "aliases": [],
+      "ownerId": "kimberly-clark",
+      "category": "personal-care",
+      "verified": false,
+      "note": "Kenvue brand. Kimberly-Clark completed its Kenvue acquisition on 2 Nov 2026 (KVUE delisted). Listed on kenvue.com/our-brands, which says Kenvue is now part of Kimberly-Clark."
+    },
+    {
+      "brand": "Band-Aid",
+      "aliases": [
+        "band aid"
+      ],
+      "ownerId": "kimberly-clark",
+      "category": "personal-care",
+      "verified": false,
+      "note": "Kenvue brand. Kimberly-Clark completed its Kenvue acquisition on 2 Nov 2026 (KVUE delisted). Listed on kenvue.com/our-brands, which says Kenvue is now part of Kimberly-Clark."
+    },
+    {
+      "brand": "Tylenol",
+      "aliases": [],
+      "ownerId": "kimberly-clark",
+      "category": "health",
+      "verified": false,
+      "note": "Kenvue brand. Kimberly-Clark completed its Kenvue acquisition on 2 Nov 2026 (KVUE delisted). Listed on kenvue.com/our-brands, which says Kenvue is now part of Kimberly-Clark."
+    },
+    {
+      "brand": "Benadryl",
+      "aliases": [],
+      "ownerId": "kimberly-clark",
+      "category": "health",
+      "verified": false,
+      "note": "Kenvue brand. Kimberly-Clark completed its Kenvue acquisition on 2 Nov 2026 (KVUE delisted). Listed on kenvue.com/our-brands, which says Kenvue is now part of Kimberly-Clark."
+    },
+    {
+      "brand": "Nicorette",
+      "aliases": [],
+      "ownerId": "kimberly-clark",
+      "category": "health",
+      "verified": false,
+      "note": "In the US Nicorette belongs to Haleon; elsewhere to Kenvue. Kenvue brand. Kimberly-Clark completed its Kenvue acquisition on 2 Nov 2026 (KVUE delisted). Listed on kenvue.com/our-brands, which says Kenvue is now part of Kimberly-Clark."
+    },
+    {
+      "brand": "Acuvue",
+      "aliases": [
+        "acuvue oasys"
+      ],
+      "ownerId": "johnson-johnson",
+      "category": "health",
+      "verified": false,
+      "note": "J&J Vision contact lenses; confirmed by J&J press releases (Sep 2026), no brand list page. J&J's consumer brands (Tylenol, Listerine, Neutrogena, Band-Aid) moved to Kenvue, now Kimberly-Clark."
+    },
+    {
+      "brand": "Dr Pepper",
+      "aliases": [
+        "dr. pepper"
+      ],
+      "ownerId": "keurig-dr-pepper",
+      "category": "drinks",
+      "verified": true,
+      "note": "KDP's rights are in North America; international rights vary by country."
+    },
+    {
+      "brand": "Canada Dry",
+      "aliases": [],
+      "ownerId": "keurig-dr-pepper",
+      "category": "drinks",
+      "verified": true,
+      "note": "KDP owns Canada Dry in North America; in many other countries the brand belongs to Coca-Cola."
+    },
+    {
+      "brand": "Snapple",
+      "aliases": [],
+      "ownerId": "keurig-dr-pepper",
+      "category": "drinks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "A&W",
+      "aliases": [
+        "a&w root beer"
+      ],
+      "ownerId": "keurig-dr-pepper",
+      "category": "drinks",
+      "verified": true,
+      "note": "A&W soft drinks; the A&W restaurants are a separate company."
+    },
+    {
+      "brand": "Keurig",
+      "aliases": [],
+      "ownerId": "keurig-dr-pepper",
+      "category": "drinks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Peet's Coffee",
+      "aliases": [
+        "peet's",
+        "peets"
+      ],
+      "ownerId": "keurig-dr-pepper",
+      "category": "drinks",
+      "verified": true,
+      "note": "JDE Peet's brand; KDP completed the JDE Peet's acquisition on 1 Apr 2026. KDP plans to spin off a Global Coffee Co, not done as of Dec 2026."
+    },
+    {
+      "brand": "Jacobs",
+      "aliases": [
+        "jacobs coffee"
+      ],
+      "ownerId": "keurig-dr-pepper",
+      "category": "drinks",
+      "verified": true,
+      "note": "JDE Peet's brand; KDP completed the JDE Peet's acquisition on 1 Apr 2026. KDP plans to spin off a Global Coffee Co, not done as of Dec 2026."
+    },
+    {
+      "brand": "L'OR",
+      "aliases": [
+        "l'or espresso"
+      ],
+      "ownerId": "keurig-dr-pepper",
+      "category": "drinks",
+      "verified": true,
+      "note": "JDE Peet's brand; KDP completed the JDE Peet's acquisition on 1 Apr 2026. KDP plans to spin off a Global Coffee Co, not done as of Dec 2026."
+    },
+    {
+      "brand": "Hershey's",
+      "aliases": [
+        "hershey",
+        "hersheys",
+        "hershey's kisses"
+      ],
+      "ownerId": "hershey",
+      "category": "confectionery",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Reese's",
+      "aliases": [
+        "reeses",
+        "reese's pieces"
+      ],
+      "ownerId": "hershey",
+      "category": "confectionery",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Twizzlers",
+      "aliases": [],
+      "ownerId": "hershey",
+      "category": "confectionery",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Jolly Rancher",
+      "aliases": [],
+      "ownerId": "hershey",
+      "category": "confectionery",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Ice Breakers",
+      "aliases": [],
+      "ownerId": "hershey",
+      "category": "confectionery",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "SkinnyPop",
+      "aliases": [
+        "skinny pop"
+      ],
+      "ownerId": "hershey",
+      "category": "snacks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Cheerios",
+      "aliases": [],
+      "ownerId": "general-mills",
+      "category": "food",
+      "verified": true,
+      "note": "Outside North America Cheerios is sold under the Nestlé name by Cereal Partners Worldwide, a General Mills-Nestlé JV."
+    },
+    {
+      "brand": "Betty Crocker",
+      "aliases": [],
+      "ownerId": "general-mills",
+      "category": "food",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Pillsbury",
+      "aliases": [],
+      "ownerId": "general-mills",
+      "category": "food",
+      "verified": false,
+      "note": "General Mills owns the trademark; US Pillsbury baking mixes are made under licence by another company. Not in the part of generalmills.com/food-we-make/brands that rendered."
+    },
+    {
+      "brand": "Old El Paso",
+      "aliases": [],
+      "ownerId": "general-mills",
+      "category": "food",
+      "verified": false,
+      "note": "Not in the part of generalmills.com/food-we-make/brands that rendered."
+    },
+    {
+      "brand": "Nature Valley",
+      "aliases": [],
+      "ownerId": "general-mills",
+      "category": "snacks",
+      "verified": false,
+      "note": "Not in the part of generalmills.com/food-we-make/brands that rendered."
+    },
+    {
+      "brand": "Häagen-Dazs",
+      "aliases": [
+        "haagen-dazs",
+        "haagen dazs"
+      ],
+      "ownerId": "general-mills",
+      "category": "dairy",
+      "verified": false,
+      "note": "General Mills owns Häagen-Dazs outside the US and Canada; in the US and Canada it is Froneri's (via Nestlé licence). Not in the part of generalmills.com/food-we-make/brands that rendered."
+    },
+    {
+      "brand": "Heinz",
+      "aliases": [
+        "heinz ketchup",
+        "heinz baked beans"
+      ],
+      "ownerId": "kraft-heinz",
+      "category": "food",
+      "verified": true,
+      "note": "Kraft Heinz paused its planned split on 11 Feb 2026."
+    },
+    {
+      "brand": "Kraft",
+      "aliases": [
+        "kraft mac & cheese",
+        "kraft macaroni and cheese",
+        "kraft singles",
+        "kraft dinner"
+      ],
+      "ownerId": "kraft-heinz",
+      "category": "food",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Oscar Mayer",
+      "aliases": [],
+      "ownerId": "kraft-heinz",
+      "category": "food",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Lea & Perrins",
+      "aliases": [
+        "lea and perrins"
+      ],
+      "ownerId": "kraft-heinz",
+      "category": "food",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "HP Sauce",
+      "aliases": [],
+      "ownerId": "kraft-heinz",
+      "category": "food",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Maxwell House",
+      "aliases": [],
+      "ownerId": "kraft-heinz",
+      "category": "drinks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Campbell's",
+      "aliases": [
+        "campbells",
+        "campbell",
+        "campbell's chunky"
+      ],
+      "ownerId": "campbells",
+      "category": "food",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Pepperidge Farm",
+      "aliases": [],
+      "ownerId": "campbells",
+      "category": "food",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Prego",
+      "aliases": [],
+      "ownerId": "campbells",
+      "category": "food",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Goldfish",
+      "aliases": [],
+      "ownerId": "campbells",
+      "category": "snacks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "V8",
+      "aliases": [],
+      "ownerId": "campbells",
+      "category": "drinks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Birds Eye",
+      "aliases": [],
+      "ownerId": "conagra",
+      "category": "food",
+      "verified": false,
+      "note": "Conagra owns Birds Eye in North America; in Europe Birds Eye belongs to Nomad Foods. conagrabrands.com returned 403."
+    },
+    {
+      "brand": "Healthy Choice",
+      "aliases": [],
+      "ownerId": "conagra",
+      "category": "food",
+      "verified": false,
+      "note": "conagrabrands.com returned 403."
+    },
+    {
+      "brand": "Duncan Hines",
+      "aliases": [],
+      "ownerId": "conagra",
+      "category": "food",
+      "verified": false,
+      "note": "conagrabrands.com returned 403."
+    },
+    {
+      "brand": "Slim Jim",
+      "aliases": [],
+      "ownerId": "conagra",
+      "category": "snacks",
+      "verified": false,
+      "note": "conagrabrands.com returned 403."
+    },
+    {
+      "brand": "Spam",
+      "aliases": [],
+      "ownerId": "hormel",
+      "category": "food",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Skippy",
+      "aliases": [],
+      "ownerId": "hormel",
+      "category": "food",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Hormel",
+      "aliases": [],
+      "ownerId": "hormel",
+      "category": "food",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Planters",
+      "aliases": [],
+      "ownerId": "hormel",
+      "category": "snacks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Monster Energy",
+      "aliases": [
+        "monster",
+        "monster ultra"
+      ],
+      "ownerId": "monster-beverage",
+      "category": "drinks",
+      "verified": false,
+      "note": "monsterbevcorp.com returned 403."
+    },
+    {
+      "brand": "Reign",
+      "aliases": [
+        "reign total body fuel"
+      ],
+      "ownerId": "monster-beverage",
+      "category": "drinks",
+      "verified": false,
+      "note": "monsterbevcorp.com returned 403."
+    },
+    {
+      "brand": "Bang",
+      "aliases": [
+        "bang energy"
+      ],
+      "ownerId": "monster-beverage",
+      "category": "drinks",
+      "verified": false,
+      "note": "Acquired by Monster in 2023. monsterbevcorp.com returned 403."
+    },
+    {
+      "brand": "Predator",
+      "aliases": [
+        "predator energy"
+      ],
+      "ownerId": "monster-beverage",
+      "category": "drinks",
+      "verified": false,
+      "note": "Monster's affordable energy brand sold across Africa. monsterbevcorp.com returned 403."
+    },
+    {
+      "brand": "Burn",
+      "aliases": [
+        "burn energy"
+      ],
+      "ownerId": "monster-beverage",
+      "category": "drinks",
+      "verified": false,
+      "note": "Acquired from Coca-Cola in 2015. monsterbevcorp.com returned 403."
+    },
+    {
+      "brand": "Coors Light",
+      "aliases": [
+        "coors"
+      ],
+      "ownerId": "molson-coors",
+      "category": "alcohol",
+      "verified": false,
+      "note": "molsoncoors.com returned 403."
+    },
+    {
+      "brand": "Miller Lite",
+      "aliases": [],
+      "ownerId": "molson-coors",
+      "category": "alcohol",
+      "verified": false,
+      "note": "Molson Coors owns Miller brands in the US; outside the US Miller rights sit with Asahi. molsoncoors.com returned 403."
+    },
+    {
+      "brand": "Blue Moon",
+      "aliases": [],
+      "ownerId": "molson-coors",
+      "category": "alcohol",
+      "verified": false,
+      "note": "molsoncoors.com returned 403."
+    },
+    {
+      "brand": "Carling",
+      "aliases": [],
+      "ownerId": "molson-coors",
+      "category": "alcohol",
+      "verified": false,
+      "note": "Molson Coors owns Carling in the UK and Canada. Carling Black Label in Africa belongs to AB InBev. molsoncoors.com returned 403."
+    },
+    {
+      "brand": "Staropramen",
+      "aliases": [],
+      "ownerId": "molson-coors",
+      "category": "alcohol",
+      "verified": false,
+      "note": "molsoncoors.com returned 403."
+    },
+    {
+      "brand": "Budweiser",
+      "aliases": [
+        "bud"
+      ],
+      "ownerId": "ab-inbev",
+      "category": "alcohol",
+      "verified": true,
+      "note": "Brewed in Nigeria by International Breweries Plc (AB InBev)."
+    },
+    {
+      "brand": "Stella Artois",
+      "aliases": [
+        "stella"
+      ],
+      "ownerId": "ab-inbev",
+      "category": "alcohol",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Corona",
+      "aliases": [
+        "corona extra"
+      ],
+      "ownerId": "ab-inbev",
+      "category": "alcohol",
+      "verified": true,
+      "note": "AB InBev owns Corona outside the US; in the US the brand belongs to Constellation Brands (STZ)."
+    },
+    {
+      "brand": "Michelob Ultra",
+      "aliases": [
+        "michelob"
+      ],
+      "ownerId": "ab-inbev",
+      "category": "alcohol",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Carling Black Label",
+      "aliases": [],
+      "ownerId": "ab-inbev",
+      "category": "alcohol",
+      "verified": true,
+      "note": "AB InBev brand in Africa; the UK/Canada Carling belongs to Molson Coors."
+    },
+    {
+      "brand": "Flying Fish",
+      "aliases": [],
+      "ownerId": "ab-inbev",
+      "category": "alcohol",
+      "verified": true,
+      "note": "Also brewed in Nigeria by International Breweries Plc."
+    },
+    {
+      "brand": "Bud Light",
+      "aliases": [],
+      "ownerId": "ab-inbev",
+      "category": "alcohol",
+      "verified": false,
+      "note": "Not on ab-inbev.com/our-brands."
+    },
+    {
+      "brand": "Beck's",
+      "aliases": [
+        "becks"
+      ],
+      "ownerId": "ab-inbev",
+      "category": "alcohol",
+      "verified": false,
+      "note": "Not on ab-inbev.com/our-brands."
+    },
+    {
+      "brand": "Hoegaarden",
+      "aliases": [],
+      "ownerId": "ab-inbev",
+      "category": "alcohol",
+      "verified": false,
+      "note": "Not on ab-inbev.com/our-brands."
+    },
+    {
+      "brand": "Leffe",
+      "aliases": [],
+      "ownerId": "ab-inbev",
+      "category": "alcohol",
+      "verified": false,
+      "note": "Not on ab-inbev.com/our-brands."
+    },
+    {
+      "brand": "Castle Lager",
+      "aliases": [],
+      "ownerId": "ab-inbev",
+      "category": "alcohol",
+      "verified": false,
+      "note": "Former SABMiller brand, AB InBev since 2016. Not on ab-inbev.com/our-brands."
+    },
+    {
+      "brand": "Trophy Lager",
+      "aliases": [
+        "trophy",
+        "trophy stout"
+      ],
+      "ownerId": "ab-inbev",
+      "category": "alcohol",
+      "verified": false,
+      "note": "Made in Nigeria by International Breweries Plc, majority-owned by AB InBev. Not on ab-inbev.com/our-brands."
+    },
+    {
+      "brand": "Hero Lager",
+      "aliases": [
+        "hero beer"
+      ],
+      "ownerId": "ab-inbev",
+      "category": "alcohol",
+      "verified": false,
+      "note": "Made in Nigeria by International Breweries Plc, majority-owned by AB InBev. Not on ab-inbev.com/our-brands."
+    },
+    {
+      "brand": "Grand Malt",
+      "aliases": [],
+      "ownerId": "ab-inbev",
+      "category": "alcohol",
+      "verified": false,
+      "note": "Made in Nigeria by International Breweries Plc, majority-owned by AB InBev. Not on ab-inbev.com/our-brands."
+    },
+    {
+      "brand": "Beta Malt",
+      "aliases": [],
+      "ownerId": "ab-inbev",
+      "category": "alcohol",
+      "verified": false,
+      "note": "Made in Nigeria by International Breweries Plc, majority-owned by AB InBev. Not on ab-inbev.com/our-brands."
+    },
+    {
+      "brand": "Guinness",
+      "aliases": [
+        "guinness foreign extra stout",
+        "guinness stout"
+      ],
+      "ownerId": "diageo",
+      "category": "alcohol",
+      "verified": true,
+      "note": "Diageo owns the brand. Since 2024 Guinness Nigeria Plc is controlled by Tolaram and makes it under a long-term Diageo licence."
+    },
+    {
+      "brand": "Johnnie Walker",
+      "aliases": [],
+      "ownerId": "diageo",
+      "category": "alcohol",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Smirnoff",
+      "aliases": [
+        "smirnoff ice"
+      ],
+      "ownerId": "diageo",
+      "category": "alcohol",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Baileys",
+      "aliases": [],
+      "ownerId": "diageo",
+      "category": "alcohol",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Captain Morgan",
+      "aliases": [],
+      "ownerId": "diageo",
+      "category": "alcohol",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Tanqueray",
+      "aliases": [],
+      "ownerId": "diageo",
+      "category": "alcohol",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Gordon's",
+      "aliases": [
+        "gordons",
+        "gordon's gin"
+      ],
+      "ownerId": "diageo",
+      "category": "alcohol",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Don Julio",
+      "aliases": [],
+      "ownerId": "diageo",
+      "category": "alcohol",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Cîroc",
+      "aliases": [
+        "ciroc"
+      ],
+      "ownerId": "diageo",
+      "category": "alcohol",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Orijin",
+      "aliases": [],
+      "ownerId": "diageo",
+      "category": "alcohol",
+      "verified": false,
+      "note": "Diageo brand made in Nigeria by Guinness Nigeria (Tolaram-controlled) under licence. Not on diageo.com/our-brands."
+    },
+    {
+      "brand": "Malta Guinness",
+      "aliases": [],
+      "ownerId": "diageo",
+      "category": "drinks",
+      "verified": false,
+      "note": "Non-alcoholic malt. Diageo owns the brand. Since 2024 Guinness Nigeria Plc is controlled by Tolaram and makes it under a long-term Diageo licence. Not on diageo.com/our-brands."
+    },
+    {
+      "brand": "Estée Lauder",
+      "aliases": [
+        "estee lauder"
+      ],
+      "ownerId": "estee-lauder",
+      "category": "beauty",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Clinique",
+      "aliases": [],
+      "ownerId": "estee-lauder",
+      "category": "beauty",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "M·A·C",
+      "aliases": [
+        "mac cosmetics",
+        "m.a.c",
+        "m.a.c cosmetics"
+      ],
+      "ownerId": "estee-lauder",
+      "category": "beauty",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Bobbi Brown",
+      "aliases": [],
+      "ownerId": "estee-lauder",
+      "category": "beauty",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "La Mer",
+      "aliases": [
+        "creme de la mer"
+      ],
+      "ownerId": "estee-lauder",
+      "category": "beauty",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Jo Malone London",
+      "aliases": [
+        "jo malone"
+      ],
+      "ownerId": "estee-lauder",
+      "category": "beauty",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "The Ordinary",
+      "aliases": [],
+      "ownerId": "estee-lauder",
+      "category": "beauty",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "CoverGirl",
+      "aliases": [
+        "cover girl"
+      ],
+      "ownerId": "coty",
+      "category": "beauty",
+      "verified": false,
+      "note": "Coty began a strategic review of its mass color cosmetics unit (CoverGirl, Rimmel, Sally Hansen, Max Factor) in Sep 2025; no sale found as of Dec 2026. Not on coty.com/brands as rendered."
+    },
+    {
+      "brand": "Rimmel",
+      "aliases": [
+        "rimmel london"
+      ],
+      "ownerId": "coty",
+      "category": "beauty",
+      "verified": false,
+      "note": "Coty began a strategic review of its mass color cosmetics unit (CoverGirl, Rimmel, Sally Hansen, Max Factor) in Sep 2025; no sale found as of Dec 2026. Not on coty.com/brands as rendered."
+    },
+    {
+      "brand": "Max Factor",
+      "aliases": [],
+      "ownerId": "coty",
+      "category": "beauty",
+      "verified": false,
+      "note": "Coty began a strategic review of its mass color cosmetics unit (CoverGirl, Rimmel, Sally Hansen, Max Factor) in Sep 2025; no sale found as of Dec 2026. Not on coty.com/brands as rendered."
+    },
+    {
+      "brand": "Sally Hansen",
+      "aliases": [],
+      "ownerId": "coty",
+      "category": "beauty",
+      "verified": true,
+      "note": "Coty began a strategic review of its mass color cosmetics unit (CoverGirl, Rimmel, Sally Hansen, Max Factor) in Sep 2025; no sale found as of Dec 2026."
+    },
+    {
+      "brand": "Arm & Hammer",
+      "aliases": [
+        "arm and hammer"
+      ],
+      "ownerId": "church-dwight",
+      "category": "home-care",
+      "verified": false,
+      "note": "churchdwight.com/brands rendered no brand list."
+    },
+    {
+      "brand": "OxiClean",
+      "aliases": [
+        "oxi clean"
+      ],
+      "ownerId": "church-dwight",
+      "category": "home-care",
+      "verified": false,
+      "note": "churchdwight.com/brands rendered no brand list."
+    },
+    {
+      "brand": "Trojan",
+      "aliases": [],
+      "ownerId": "church-dwight",
+      "category": "personal-care",
+      "verified": false,
+      "note": "churchdwight.com/brands rendered no brand list."
+    },
+    {
+      "brand": "Batiste",
+      "aliases": [],
+      "ownerId": "church-dwight",
+      "category": "personal-care",
+      "verified": false,
+      "note": "churchdwight.com/brands rendered no brand list."
+    },
+    {
+      "brand": "First Response",
+      "aliases": [],
+      "ownerId": "church-dwight",
+      "category": "personal-care",
+      "verified": false,
+      "note": "churchdwight.com/brands rendered no brand list."
+    },
+    {
+      "brand": "Clorox",
+      "aliases": [],
+      "ownerId": "clorox",
+      "category": "home-care",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Glad",
+      "aliases": [],
+      "ownerId": "clorox",
+      "category": "home-care",
+      "verified": true,
+      "note": "Clorox-run joint venture with P&G."
+    },
+    {
+      "brand": "Pine-Sol",
+      "aliases": [
+        "pine sol"
+      ],
+      "ownerId": "clorox",
+      "category": "home-care",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Kingsford",
+      "aliases": [],
+      "ownerId": "clorox",
+      "category": "home-care",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Brita",
+      "aliases": [],
+      "ownerId": "clorox",
+      "category": "home-care",
+      "verified": true,
+      "note": "Clorox holds Brita rights in the Americas; elsewhere Brita belongs to Brita SE (Germany)."
+    },
+    {
+      "brand": "Hidden Valley",
+      "aliases": [
+        "hidden valley ranch"
+      ],
+      "ownerId": "clorox",
+      "category": "food",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Burt's Bees",
+      "aliases": [
+        "burts bees"
+      ],
+      "ownerId": "clorox",
+      "category": "personal-care",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Purell",
+      "aliases": [],
+      "ownerId": "clorox",
+      "category": "personal-care",
+      "verified": true,
+      "note": "Clorox completed its GOJO Industries (Purell) acquisition on 1 Apr 2026."
+    },
+    {
+      "brand": "Sensodyne",
+      "aliases": [],
+      "ownerId": "haleon",
+      "category": "personal-care",
+      "verified": false,
+      "note": "haleon.com served a bot challenge. Haleon exited direct operations in Nigeria in 2024; brand still Haleon's."
+    },
+    {
+      "brand": "parodontax",
+      "aliases": [
+        "paradontax"
+      ],
+      "ownerId": "haleon",
+      "category": "personal-care",
+      "verified": false,
+      "note": "haleon.com served a bot challenge. Haleon exited direct operations in Nigeria in 2024; brand still Haleon's."
+    },
+    {
+      "brand": "Aquafresh",
+      "aliases": [],
+      "ownerId": "haleon",
+      "category": "personal-care",
+      "verified": false,
+      "note": "haleon.com served a bot challenge. Haleon exited direct operations in Nigeria in 2024; brand still Haleon's."
+    },
+    {
+      "brand": "Panadol",
+      "aliases": [
+        "panadol extra"
+      ],
+      "ownerId": "haleon",
+      "category": "health",
+      "verified": false,
+      "note": "haleon.com served a bot challenge. Haleon exited direct operations in Nigeria in 2024; brand still Haleon's."
+    },
+    {
+      "brand": "Advil",
+      "aliases": [],
+      "ownerId": "haleon",
+      "category": "health",
+      "verified": false,
+      "note": "haleon.com served a bot challenge. Haleon exited direct operations in Nigeria in 2024; brand still Haleon's."
+    },
+    {
+      "brand": "Centrum",
+      "aliases": [],
+      "ownerId": "haleon",
+      "category": "health",
+      "verified": false,
+      "note": "haleon.com served a bot challenge. Haleon exited direct operations in Nigeria in 2024; brand still Haleon's."
+    },
+    {
+      "brand": "Voltaren",
+      "aliases": [],
+      "ownerId": "haleon",
+      "category": "health",
+      "verified": false,
+      "note": "Haleon owns the over-the-counter Voltaren; prescription Voltaren is Novartis. haleon.com served a bot challenge. Haleon exited direct operations in Nigeria in 2024; brand still Haleon's."
+    },
+    {
+      "brand": "Eno",
+      "aliases": [
+        "eno fruit salt"
+      ],
+      "ownerId": "haleon",
+      "category": "health",
+      "verified": false,
+      "note": "haleon.com served a bot challenge. Haleon exited direct operations in Nigeria in 2024; brand still Haleon's."
+    },
+    {
+      "brand": "Scott's Emulsion",
+      "aliases": [
+        "scotts emulsion",
+        "scott's"
+      ],
+      "ownerId": "haleon",
+      "category": "health",
+      "verified": false,
+      "note": "haleon.com served a bot challenge. Haleon exited direct operations in Nigeria in 2024; brand still Haleon's."
+    },
+    {
+      "brand": "Dettol",
+      "aliases": [],
+      "ownerId": "reckitt",
+      "category": "home-care",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Harpic",
+      "aliases": [],
+      "ownerId": "reckitt",
+      "category": "home-care",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Lysol",
+      "aliases": [],
+      "ownerId": "reckitt",
+      "category": "home-care",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Vanish",
+      "aliases": [],
+      "ownerId": "reckitt",
+      "category": "home-care",
+      "verified": false,
+      "note": "Not in the part of reckitt.com/our-brands that rendered."
+    },
+    {
+      "brand": "Finish",
+      "aliases": [],
+      "ownerId": "reckitt",
+      "category": "home-care",
+      "verified": false,
+      "note": "Not in the part of reckitt.com/our-brands that rendered."
+    },
+    {
+      "brand": "Strepsils",
+      "aliases": [],
+      "ownerId": "reckitt",
+      "category": "health",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Gaviscon",
+      "aliases": [],
+      "ownerId": "reckitt",
+      "category": "health",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Nurofen",
+      "aliases": [],
+      "ownerId": "reckitt",
+      "category": "health",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Durex",
+      "aliases": [],
+      "ownerId": "reckitt",
+      "category": "health",
+      "verified": false,
+      "note": "Not in the part of reckitt.com/our-brands that rendered."
+    },
+    {
+      "brand": "Enfamil",
+      "aliases": [
+        "enfagrow",
+        "mead johnson"
+      ],
+      "ownerId": "reckitt",
+      "category": "baby-care",
+      "verified": false,
+      "note": "Mead Johnson brand. Reckitt has been trying to sell Mead Johnson (talks with Danone reported Apr 2026); no signed deal found as of Dec 2026. Not in the part of reckitt.com/our-brands that rendered."
+    },
+    {
+      "brand": "Milo",
+      "aliases": [],
+      "ownerId": "nestle",
+      "category": "drinks",
+      "verified": false,
+      "note": "nestle.com returned 403."
+    },
+    {
+      "brand": "Nescafé",
+      "aliases": [
+        "nescafe",
+        "nescafe classic",
+        "nescafé classic"
+      ],
+      "ownerId": "nestle",
+      "category": "drinks",
+      "verified": false,
+      "note": "nestle.com returned 403."
+    },
+    {
+      "brand": "Nestlé Pure Life",
+      "aliases": [
+        "pure life"
+      ],
+      "ownerId": "nestle",
+      "category": "drinks",
+      "verified": false,
+      "note": "Nestlé agreed in Jul 2026 to put its waters business into a 50/50 JV with Platinum Equity, closing expected H1 2027; still Nestlé as of Dec 2026. nestle.com returned 403."
+    },
+    {
+      "brand": "Perrier",
+      "aliases": [],
+      "ownerId": "nestle",
+      "category": "drinks",
+      "verified": false,
+      "note": "Waters JV with Platinum Equity pending (expected H1 2027). nestle.com returned 403."
+    },
+    {
+      "brand": "S.Pellegrino",
+      "aliases": [
+        "san pellegrino",
+        "sanpellegrino"
+      ],
+      "ownerId": "nestle",
+      "category": "drinks",
+      "verified": false,
+      "note": "Waters JV with Platinum Equity pending (expected H1 2027). nestle.com returned 403."
+    },
+    {
+      "brand": "Nesquik",
+      "aliases": [],
+      "ownerId": "nestle",
+      "category": "drinks",
+      "verified": false,
+      "note": "nestle.com returned 403."
+    },
+    {
+      "brand": "Coffee mate",
+      "aliases": [
+        "coffee-mate",
+        "coffeemate"
+      ],
+      "ownerId": "nestle",
+      "category": "drinks",
+      "verified": false,
+      "note": "nestle.com returned 403."
+    },
+    {
+      "brand": "Maggi",
+      "aliases": [
+        "maggi cubes",
+        "maggi star"
+      ],
+      "ownerId": "nestle",
+      "category": "food",
+      "verified": false,
+      "note": "nestle.com returned 403."
+    },
+    {
+      "brand": "Golden Morn",
+      "aliases": [],
+      "ownerId": "nestle",
+      "category": "food",
+      "verified": false,
+      "note": "Nestlé Nigeria cereal. nestle.com returned 403."
+    },
+    {
+      "brand": "Nestlé",
+      "aliases": [
+        "nestle"
+      ],
+      "ownerId": "nestle",
+      "category": "food",
+      "verified": false,
+      "note": "Generic Nestlé-branded products. nestle.com returned 403."
+    },
+    {
+      "brand": "Nido",
+      "aliases": [],
+      "ownerId": "nestle",
+      "category": "dairy",
+      "verified": false,
+      "note": "nestle.com returned 403."
+    },
+    {
+      "brand": "Cerelac",
+      "aliases": [],
+      "ownerId": "nestle",
+      "category": "baby-care",
+      "verified": false,
+      "note": "nestle.com returned 403."
+    },
+    {
+      "brand": "NAN",
+      "aliases": [
+        "nan optipro"
+      ],
+      "ownerId": "nestle",
+      "category": "baby-care",
+      "verified": false,
+      "note": "nestle.com returned 403."
+    },
+    {
+      "brand": "Lactogen",
+      "aliases": [],
+      "ownerId": "nestle",
+      "category": "baby-care",
+      "verified": false,
+      "note": "nestle.com returned 403."
+    },
+    {
+      "brand": "KitKat",
+      "aliases": [
+        "kit kat"
+      ],
+      "ownerId": "nestle",
+      "category": "confectionery",
+      "verified": false,
+      "note": "Nestlé worldwide; in the US Kit Kat is made and sold by Hershey under licence. nestle.com returned 403."
+    },
+    {
+      "brand": "Purina",
+      "aliases": [
+        "purina pro plan",
+        "purina one"
+      ],
+      "ownerId": "nestle",
+      "category": "pet-care",
+      "verified": false,
+      "note": "nestle.com returned 403."
+    },
+    {
+      "brand": "Activia",
+      "aliases": [],
+      "ownerId": "danone",
+      "category": "dairy",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Danone",
+      "aliases": [],
+      "ownerId": "danone",
+      "category": "dairy",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Actimel",
+      "aliases": [],
+      "ownerId": "danone",
+      "category": "dairy",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Alpro",
+      "aliases": [],
+      "ownerId": "danone",
+      "category": "dairy",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Evian",
+      "aliases": [],
+      "ownerId": "danone",
+      "category": "drinks",
+      "verified": true,
+      "note": "In the US, evian is distributed by Keurig Dr Pepper; the brand is Danone's."
+    },
+    {
+      "brand": "Volvic",
+      "aliases": [],
+      "ownerId": "danone",
+      "category": "drinks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Aptamil",
+      "aliases": [],
+      "ownerId": "danone",
+      "category": "baby-care",
+      "verified": false,
+      "note": "Danone (Nutricia) infant formula; not on danone.com/brands as rendered."
+    },
+    {
+      "brand": "Cow & Gate",
+      "aliases": [
+        "cow and gate"
+      ],
+      "ownerId": "danone",
+      "category": "baby-care",
+      "verified": false,
+      "note": "Danone (Nutricia) infant formula; not on danone.com/brands as rendered."
+    },
+    {
+      "brand": "Heineken",
+      "aliases": [],
+      "ownerId": "heineken",
+      "category": "alcohol",
+      "verified": true,
+      "note": "Brewed in Nigeria by Nigerian Breweries Plc (Heineken majority-owned)."
+    },
+    {
+      "brand": "Amstel",
+      "aliases": [],
+      "ownerId": "heineken",
+      "category": "alcohol",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Birra Moretti",
+      "aliases": [
+        "moretti"
+      ],
+      "ownerId": "heineken",
+      "category": "alcohol",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Tiger Beer",
+      "aliases": [
+        "tiger lager"
+      ],
+      "ownerId": "heineken",
+      "category": "alcohol",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Desperados",
+      "aliases": [],
+      "ownerId": "heineken",
+      "category": "alcohol",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Strongbow",
+      "aliases": [],
+      "ownerId": "heineken",
+      "category": "alcohol",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Star Lager",
+      "aliases": [
+        "star lager beer"
+      ],
+      "ownerId": "heineken",
+      "category": "alcohol",
+      "verified": false,
+      "note": "Nigerian Breweries Plc brand; Heineken holds the majority of Nigerian Breweries. Not on theheinekencompany.com/our-brands."
+    },
+    {
+      "brand": "Gulder",
+      "aliases": [],
+      "ownerId": "heineken",
+      "category": "alcohol",
+      "verified": false,
+      "note": "Nigerian Breweries Plc brand; Heineken holds the majority of Nigerian Breweries. Not on theheinekencompany.com/our-brands."
+    },
+    {
+      "brand": "Life Continental Lager",
+      "aliases": [
+        "life lager"
+      ],
+      "ownerId": "heineken",
+      "category": "alcohol",
+      "verified": false,
+      "note": "Nigerian Breweries Plc brand; Heineken holds the majority of Nigerian Breweries. Not on theheinekencompany.com/our-brands."
+    },
+    {
+      "brand": "Goldberg",
+      "aliases": [
+        "goldberg lager"
+      ],
+      "ownerId": "heineken",
+      "category": "alcohol",
+      "verified": false,
+      "note": "Nigerian Breweries Plc brand; Heineken holds the majority of Nigerian Breweries. Not on theheinekencompany.com/our-brands."
+    },
+    {
+      "brand": "'33' Export",
+      "aliases": [
+        "33 export",
+        "33 export lager"
+      ],
+      "ownerId": "heineken",
+      "category": "alcohol",
+      "verified": false,
+      "note": "Nigerian Breweries Plc brand; Heineken holds the majority of Nigerian Breweries. Not on theheinekencompany.com/our-brands."
+    },
+    {
+      "brand": "Legend Extra Stout",
+      "aliases": [
+        "legend stout"
+      ],
+      "ownerId": "heineken",
+      "category": "alcohol",
+      "verified": false,
+      "note": "Nigerian Breweries Plc brand; Heineken holds the majority of Nigerian Breweries. Not on theheinekencompany.com/our-brands."
+    },
+    {
+      "brand": "Maltina",
+      "aliases": [],
+      "ownerId": "heineken",
+      "category": "drinks",
+      "verified": false,
+      "note": "Non-alcoholic malt. Nigerian Breweries Plc brand; Heineken holds the majority of Nigerian Breweries. Not on theheinekencompany.com/our-brands."
+    },
+    {
+      "brand": "Amstel Malta",
+      "aliases": [],
+      "ownerId": "heineken",
+      "category": "drinks",
+      "verified": false,
+      "note": "Non-alcoholic malt. Nigerian Breweries Plc brand; Heineken holds the majority of Nigerian Breweries. Not on theheinekencompany.com/our-brands."
+    },
+    {
+      "brand": "Fayrouz",
+      "aliases": [],
+      "ownerId": "heineken",
+      "category": "drinks",
+      "verified": false,
+      "note": "Non-alcoholic. Nigerian Breweries Plc brand; Heineken holds the majority of Nigerian Breweries. Not on theheinekencompany.com/our-brands."
+    },
+    {
+      "brand": "M&M's",
+      "aliases": [
+        "m&ms",
+        "m & m's",
+        "m and m's"
+      ],
+      "ownerId": "mars",
+      "category": "confectionery",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Snickers",
+      "aliases": [],
+      "ownerId": "mars",
+      "category": "confectionery",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Twix",
+      "aliases": [],
+      "ownerId": "mars",
+      "category": "confectionery",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Mars",
+      "aliases": [
+        "mars bar"
+      ],
+      "ownerId": "mars",
+      "category": "confectionery",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Galaxy",
+      "aliases": [],
+      "ownerId": "mars",
+      "category": "confectionery",
+      "verified": true,
+      "note": "Mars chocolate, sold as Dove in the US. Samsung's Galaxy phones are a different brand."
+    },
+    {
+      "brand": "Maltesers",
+      "aliases": [],
+      "ownerId": "mars",
+      "category": "confectionery",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Bounty",
+      "aliases": [],
+      "ownerId": "mars",
+      "category": "confectionery",
+      "verified": true,
+      "note": "Mars chocolate bar. Bounty paper towels are a separate P&G brand."
+    },
+    {
+      "brand": "Skittles",
+      "aliases": [],
+      "ownerId": "mars",
+      "category": "confectionery",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Starburst",
+      "aliases": [],
+      "ownerId": "mars",
+      "category": "confectionery",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Extra",
+      "aliases": [
+        "extra gum",
+        "wrigley's extra"
+      ],
+      "ownerId": "mars",
+      "category": "confectionery",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Orbit",
+      "aliases": [],
+      "ownerId": "mars",
+      "category": "confectionery",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Pringles",
+      "aliases": [],
+      "ownerId": "mars",
+      "category": "snacks",
+      "verified": true,
+      "note": "Kellanova brand; Mars completed its Kellanova acquisition on 11 Dec 2025."
+    },
+    {
+      "brand": "Cheez-It",
+      "aliases": [
+        "cheez it",
+        "cheezit"
+      ],
+      "ownerId": "mars",
+      "category": "snacks",
+      "verified": true,
+      "note": "Kellanova brand; Mars completed its Kellanova acquisition on 11 Dec 2025."
+    },
+    {
+      "brand": "KIND",
+      "aliases": [
+        "kind bar",
+        "kind snacks"
+      ],
+      "ownerId": "mars",
+      "category": "snacks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Kellogg's",
+      "aliases": [
+        "kelloggs",
+        "kellogg",
+        "kellogg's corn flakes"
+      ],
+      "ownerId": "mars",
+      "category": "food",
+      "verified": true,
+      "note": "Outside the US, Canada and the Caribbean the Kellogg's cereal brand belongs to Kellanova, owned by Mars since 11 Dec 2025. In North America Kellogg's cereals belong to WK Kellogg Co, owned by Ferrero."
+    },
+    {
+      "brand": "Pop-Tarts",
+      "aliases": [
+        "pop tarts"
+      ],
+      "ownerId": "mars",
+      "category": "food",
+      "verified": true,
+      "note": "Kellanova brand; Mars completed its Kellanova acquisition on 11 Dec 2025."
+    },
+    {
+      "brand": "Coco Pops",
+      "aliases": [],
+      "ownerId": "mars",
+      "category": "food",
+      "verified": false,
+      "note": "Kellogg's cereal outside North America. Kellanova brand; Mars completed its Kellanova acquisition on 11 Dec 2025. Not on mars.com/our-brands."
+    },
+    {
+      "brand": "Ben's Original",
+      "aliases": [
+        "uncle ben's",
+        "uncle bens"
+      ],
+      "ownerId": "mars",
+      "category": "food",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Pedigree",
+      "aliases": [],
+      "ownerId": "mars",
+      "category": "pet-care",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Whiskas",
+      "aliases": [],
+      "ownerId": "mars",
+      "category": "pet-care",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Royal Canin",
+      "aliases": [],
+      "ownerId": "mars",
+      "category": "pet-care",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Nutella",
+      "aliases": [],
+      "ownerId": "ferrero",
+      "category": "confectionery",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Kinder",
+      "aliases": [
+        "kinder bueno",
+        "kinder joy",
+        "kinder surprise",
+        "kinder chocolate",
+        "kinder country"
+      ],
+      "ownerId": "ferrero",
+      "category": "confectionery",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Ferrero Rocher",
+      "aliases": [
+        "ferrero"
+      ],
+      "ownerId": "ferrero",
+      "category": "confectionery",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Tic Tac",
+      "aliases": [
+        "tictac"
+      ],
+      "ownerId": "ferrero",
+      "category": "confectionery",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Raffaello",
+      "aliases": [],
+      "ownerId": "ferrero",
+      "category": "confectionery",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Butterfinger",
+      "aliases": [],
+      "ownerId": "ferrero",
+      "category": "confectionery",
+      "verified": true,
+      "note": "Ferrero bought Nestlé's US confectionery in 2018."
+    },
+    {
+      "brand": "Keebler",
+      "aliases": [],
+      "ownerId": "ferrero",
+      "category": "snacks",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Frosted Flakes",
+      "aliases": [],
+      "ownerId": "ferrero",
+      "category": "food",
+      "verified": false,
+      "note": "Kellogg's cereal in North America. WK Kellogg Co brand; Ferrero completed its WK Kellogg acquisition in 2025. Not on ferrero.com all-brands page. Outside North America the same cereal is Frosties (Kellanova, now Mars)."
+    },
+    {
+      "brand": "Peak",
+      "aliases": [
+        "peak milk",
+        "peak evaporated milk",
+        "peak 456"
+      ],
+      "ownerId": "frieslandcampina",
+      "category": "dairy",
+      "verified": false,
+      "note": "FrieslandCampina is a farmer-owned cooperative (unlisted). FrieslandCampina WAMCO makes it in Nigeria. Not on page 1 of frieslandcampina.com/brands; page 2 did not render."
+    },
+    {
+      "brand": "Three Crowns",
+      "aliases": [
+        "3 crowns"
+      ],
+      "ownerId": "frieslandcampina",
+      "category": "dairy",
+      "verified": true,
+      "note": "FrieslandCampina is a farmer-owned cooperative (unlisted). FrieslandCampina WAMCO makes it in Nigeria."
+    },
+    {
+      "brand": "Rainbow",
+      "aliases": [
+        "rainbow evaporated milk"
+      ],
+      "ownerId": "frieslandcampina",
+      "category": "dairy",
+      "verified": true,
+      "note": "FrieslandCampina is a farmer-owned cooperative (unlisted). FrieslandCampina WAMCO makes it in Nigeria."
+    },
+    {
+      "brand": "Dutch Lady",
+      "aliases": [],
+      "ownerId": "frieslandcampina",
+      "category": "dairy",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Campina",
+      "aliases": [],
+      "ownerId": "frieslandcampina",
+      "category": "dairy",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Frico",
+      "aliases": [],
+      "ownerId": "frieslandcampina",
+      "category": "dairy",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Chocomel",
+      "aliases": [],
+      "ownerId": "frieslandcampina",
+      "category": "dairy",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Friso",
+      "aliases": [
+        "friso gold"
+      ],
+      "ownerId": "frieslandcampina",
+      "category": "baby-care",
+      "verified": false,
+      "note": "Not on page 1 of frieslandcampina.com/brands; page 2 did not render."
+    },
+    {
+      "brand": "Dano",
+      "aliases": [
+        "arla dano",
+        "dano milk",
+        "dano cool cow"
+      ],
+      "ownerId": "arla-foods",
+      "category": "dairy",
+      "verified": true,
+      "note": "Arla is a farmer-owned cooperative (unlisted). Listed as Arla Dano."
+    },
+    {
+      "brand": "Lurpak",
+      "aliases": [],
+      "ownerId": "arla-foods",
+      "category": "dairy",
+      "verified": true,
+      "note": "Arla is a farmer-owned cooperative (unlisted)."
+    },
+    {
+      "brand": "Castello",
+      "aliases": [],
+      "ownerId": "arla-foods",
+      "category": "dairy",
+      "verified": true,
+      "note": "Arla is a farmer-owned cooperative (unlisted)."
+    },
+    {
+      "brand": "Puck",
+      "aliases": [],
+      "ownerId": "arla-foods",
+      "category": "dairy",
+      "verified": true,
+      "note": "Arla is a farmer-owned cooperative (unlisted)."
+    },
+    {
+      "brand": "Arla",
+      "aliases": [],
+      "ownerId": "arla-foods",
+      "category": "dairy",
+      "verified": true,
+      "note": "Arla is a farmer-owned cooperative (unlisted)."
+    },
+    {
+      "brand": "Lipton",
+      "aliases": [
+        "lipton yellow label",
+        "lipton tea"
+      ],
+      "ownerId": "lipton-teas-and-infusions",
+      "category": "drinks",
+      "verified": false,
+      "note": "Hot tea brand owned by LIPTON Teas and Infusions (CVC, private since 2022), except India, Nepal and Indonesia where Unilever kept it. Lipton Ice Tea is a PepsiCo joint venture. liptonteas.com returned 403."
+    },
+    {
+      "brand": "PG Tips",
+      "aliases": [],
+      "ownerId": "lipton-teas-and-infusions",
+      "category": "drinks",
+      "verified": false,
+      "note": "LIPTON Teas and Infusions is owned by CVC Capital Partners since 2022. liptonteas.com returned 403."
+    },
+    {
+      "brand": "Pukka",
+      "aliases": [],
+      "ownerId": "lipton-teas-and-infusions",
+      "category": "drinks",
+      "verified": false,
+      "note": "LIPTON Teas and Infusions is owned by CVC Capital Partners since 2022. liptonteas.com returned 403."
+    },
+    {
+      "brand": "TAZO",
+      "aliases": [],
+      "ownerId": "lipton-teas-and-infusions",
+      "category": "drinks",
+      "verified": false,
+      "note": "LIPTON Teas and Infusions is owned by CVC Capital Partners since 2022. liptonteas.com returned 403."
+    },
+    {
+      "brand": "Brooke Bond",
+      "aliases": [],
+      "ownerId": "lipton-teas-and-infusions",
+      "category": "drinks",
+      "verified": false,
+      "note": "LIPTON Teas and Infusions is owned by CVC Capital Partners since 2022. liptonteas.com returned 403."
+    },
+    {
+      "brand": "Indomie",
+      "aliases": [
+        "indomie noodles",
+        "indomie instant noodles"
+      ],
+      "ownerId": "indofood-cbp",
+      "category": "noodles",
+      "verified": false,
+      "note": "Trademark owned by Indofood CBP (IDX-listed). In Nigeria Indomie is made by Dufil Prima Foods, a Tolaram/Salim company, per dufil.com. indofoodcbp.com failed TLS."
+    },
+    {
+      "brand": "Dangote Sugar",
+      "aliases": [
+        "dangote granulated sugar"
+      ],
+      "ownerId": "dangote-sugar",
+      "category": "food",
+      "verified": true,
+      "note": "Listed on the Nigerian Exchange only."
+    },
+    {
+      "brand": "Golden Penny",
+      "aliases": [
+        "golden penny semovita",
+        "golden penny spaghetti",
+        "golden penny flour"
+      ],
+      "ownerId": "flour-mills-of-nigeria",
+      "category": "food",
+      "verified": false,
+      "note": "Flour Mills of Nigeria is listed on the Nigerian Exchange only. fmnplc.com failed TLS."
+    },
+    {
+      "brand": "Honeywell",
+      "aliases": [
+        "honeywell superfine flour",
+        "honeywell flour",
+        "honeywell semolina"
+      ],
+      "ownerId": "flour-mills-of-nigeria",
+      "category": "food",
+      "verified": false,
+      "note": "Nigerian flour/pasta brand; FMN acquired Honeywell Flour Mills in 2022 and relaunched the brand in 2024. Unrelated to Honeywell International (HON). Flour Mills of Nigeria is listed on the Nigerian Exchange only. fmnplc.com failed TLS."
+    },
+    {
+      "brand": "Hollandia",
+      "aliases": [
+        "hollandia evaporated milk",
+        "hollandia yoghurt",
+        "hollandia yogurt"
+      ],
+      "ownerId": "uac-of-nigeria",
+      "category": "dairy",
+      "verified": false,
+      "note": "Coca-Cola sold CHI Limited (Chivita|Hollandia) to UAC of Nigeria; completed Oct 2025. UAC is listed on the Nigerian Exchange only. uacnplc.com lists CHI Limited but not the brand names."
+    },
+    {
+      "brand": "Chivita",
+      "aliases": [
+        "chivita 100%",
+        "chi exotic"
+      ],
+      "ownerId": "uac-of-nigeria",
+      "category": "drinks",
+      "verified": false,
+      "note": "Coca-Cola sold CHI Limited (Chivita|Hollandia) to UAC of Nigeria; completed Oct 2025. UAC is listed on the Nigerian Exchange only. uacnplc.com lists CHI Limited but not the brand names."
+    },
+    {
+      "brand": "Cowbell",
+      "aliases": [
+        "cowbell milk",
+        "cowbellpikin"
+      ],
+      "ownerId": "promasidor",
+      "category": "dairy",
+      "verified": true,
+      "note": "Promasidor is private; Ajinomoto holds a 33.33% stake (2016)."
+    },
+    {
+      "brand": "Loya",
+      "aliases": [
+        "loya milk"
+      ],
+      "ownerId": "promasidor",
+      "category": "dairy",
+      "verified": true,
+      "note": "Promasidor is private; Ajinomoto holds a 33.33% stake (2016)."
+    },
+    {
+      "brand": "Miksi",
+      "aliases": [],
+      "ownerId": "promasidor",
+      "category": "dairy",
+      "verified": true,
+      "note": "Promasidor is private; Ajinomoto holds a 33.33% stake (2016)."
+    },
+    {
+      "brand": "Onga",
+      "aliases": [
+        "onga seasoning"
+      ],
+      "ownerId": "promasidor",
+      "category": "food",
+      "verified": true,
+      "note": "Promasidor is private; Ajinomoto holds a 33.33% stake (2016)."
+    },
+    {
+      "brand": "Premier Cool",
+      "aliases": [
+        "premier soap"
+      ],
+      "ownerId": "pz-cussons",
+      "category": "personal-care",
+      "verified": true,
+      "note": "PZ Cussons is LSE-listed; PZ Cussons Nigeria is NGX-listed. PZ dropped its plan to sell the Nigerian business in Dec 2025."
+    },
+    {
+      "brand": "Morning Fresh",
+      "aliases": [],
+      "ownerId": "pz-cussons",
+      "category": "personal-care",
+      "verified": true,
+      "note": "PZ Cussons is LSE-listed; PZ Cussons Nigeria is NGX-listed. PZ dropped its plan to sell the Nigerian business in Dec 2025."
+    },
+    {
+      "brand": "Carex",
+      "aliases": [],
+      "ownerId": "pz-cussons",
+      "category": "personal-care",
+      "verified": true,
+      "note": "PZ Cussons is LSE-listed; PZ Cussons Nigeria is NGX-listed. PZ dropped its plan to sell the Nigerian business in Dec 2025."
+    },
+    {
+      "brand": "Imperial Leather",
+      "aliases": [],
+      "ownerId": "pz-cussons",
+      "category": "personal-care",
+      "verified": true,
+      "note": "PZ Cussons is LSE-listed; PZ Cussons Nigeria is NGX-listed. PZ dropped its plan to sell the Nigerian business in Dec 2025."
+    },
+    {
+      "brand": "Cussons Baby",
+      "aliases": [],
+      "ownerId": "pz-cussons",
+      "category": "baby-care",
+      "verified": true,
+      "note": "PZ Cussons is LSE-listed; PZ Cussons Nigeria is NGX-listed. PZ dropped its plan to sell the Nigerian business in Dec 2025."
+    },
+    {
+      "brand": "L'Oréal Paris",
+      "aliases": [
+        "l'oreal",
+        "loreal",
+        "l'oreal paris",
+        "l'oréal"
+      ],
+      "ownerId": "loreal",
+      "category": "beauty",
+      "verified": true,
+      "note": "Listed on Euronext Paris; US ADR is OTC only."
+    },
+    {
+      "brand": "Garnier",
+      "aliases": [],
+      "ownerId": "loreal",
+      "category": "beauty",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Maybelline New York",
+      "aliases": [
+        "maybelline"
+      ],
+      "ownerId": "loreal",
+      "category": "beauty",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Lancôme",
+      "aliases": [
+        "lancome"
+      ],
+      "ownerId": "loreal",
+      "category": "beauty",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "CeraVe",
+      "aliases": [],
+      "ownerId": "loreal",
+      "category": "beauty",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "La Roche-Posay",
+      "aliases": [
+        "la roche posay"
+      ],
+      "ownerId": "loreal",
+      "category": "beauty",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "NYX Professional Makeup",
+      "aliases": [
+        "nyx"
+      ],
+      "ownerId": "loreal",
+      "category": "beauty",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Dark and Lovely",
+      "aliases": [
+        "dark & lovely"
+      ],
+      "ownerId": "loreal",
+      "category": "beauty",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Samsung",
+      "aliases": [
+        "samsung galaxy"
+      ],
+      "ownerId": "samsung-electronics",
+      "category": "tech",
+      "verified": false,
+      "note": "Listed in Korea (KRX) only. No brand list page fetched."
+    },
+    {
+      "brand": "adidas",
+      "aliases": [],
+      "ownerId": "adidas",
+      "category": "apparel",
+      "verified": false,
+      "note": "Listed in Germany; US ADR is OTC only. Reebok was sold to Authentic Brands in 2022. adidas-group.com timed out."
+    },
+    {
+      "brand": "Sony",
+      "aliases": [],
+      "ownerId": "sony",
+      "category": "tech",
+      "verified": false,
+      "note": "sony.com blocked automated fetch."
+    },
+    {
+      "brand": "PlayStation",
+      "aliases": [
+        "ps5",
+        "playstation 5"
+      ],
+      "ownerId": "sony",
+      "category": "tech",
+      "verified": false,
+      "note": "sony.com blocked automated fetch."
+    },
+    {
+      "brand": "Philips",
+      "aliases": [],
+      "ownerId": "philips",
+      "category": "personal-care",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Philips Avent",
+      "aliases": [
+        "avent"
+      ],
+      "ownerId": "philips",
+      "category": "personal-care",
+      "verified": false,
+      "note": "Not on philips.com/a-w/about/brands.html as rendered."
+    },
+    {
+      "brand": "Toyota",
+      "aliases": [],
+      "ownerId": "toyota",
+      "category": "tech",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Apple",
+      "aliases": [],
+      "ownerId": "apple",
+      "category": "tech",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "iPhone",
+      "aliases": [],
+      "ownerId": "apple",
+      "category": "tech",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "iPad",
+      "aliases": [],
+      "ownerId": "apple",
+      "category": "tech",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "AirPods",
+      "aliases": [],
+      "ownerId": "apple",
+      "category": "tech",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Beats",
+      "aliases": [
+        "beats by dre",
+        "beats by dr. dre"
+      ],
+      "ownerId": "apple",
+      "category": "tech",
+      "verified": false,
+      "note": "Owned by Apple since 2014; not on apple.com home page."
+    },
+    {
+      "brand": "Nike",
+      "aliases": [],
+      "ownerId": "nike",
+      "category": "apparel",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Jordan",
+      "aliases": [
+        "air jordan",
+        "jordan brand"
+      ],
+      "ownerId": "nike",
+      "category": "apparel",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Converse",
+      "aliases": [],
+      "ownerId": "nike",
+      "category": "apparel",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "McDonald's",
+      "aliases": [
+        "mcdonalds"
+      ],
+      "ownerId": "mcdonalds",
+      "category": "restaurant",
+      "verified": false,
+      "note": "corporate.mcdonalds.com returned 403."
+    },
+    {
+      "brand": "Starbucks",
+      "aliases": [],
+      "ownerId": "starbucks",
+      "category": "drinks",
+      "verified": false,
+      "note": "Packaged Starbucks coffee in shops is made and sold by Nestlé under the Global Coffee Alliance licence; the brand is Starbucks'. about.starbucks.com returned 403."
+    },
+    {
+      "brand": "Walmart",
+      "aliases": [],
+      "ownerId": "walmart",
+      "category": "retail",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Member's Mark",
+      "aliases": [
+        "members mark"
+      ],
+      "ownerId": "walmart",
+      "category": "retail",
+      "verified": true,
+      "note": "Sam's Club (Walmart) store brand."
+    },
+    {
+      "brand": "Great Value",
+      "aliases": [],
+      "ownerId": "walmart",
+      "category": "retail",
+      "verified": false,
+      "note": "Walmart store brand; not on corporate.walmart.com/about."
+    },
+    {
+      "brand": "Equate",
+      "aliases": [],
+      "ownerId": "walmart",
+      "category": "retail",
+      "verified": false,
+      "note": "Walmart store brand; not on corporate.walmart.com/about."
+    },
+    {
+      "brand": "Kirkland Signature",
+      "aliases": [
+        "kirkland"
+      ],
+      "ownerId": "costco",
+      "category": "retail",
+      "verified": false,
+      "note": "Costco's store brand; Costco brand page found via search (costco.ca), not fetched."
+    },
+    {
+      "brand": "Kindle",
+      "aliases": [],
+      "ownerId": "amazon",
+      "category": "tech",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Echo",
+      "aliases": [
+        "amazon echo"
+      ],
+      "ownerId": "amazon",
+      "category": "tech",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Ring",
+      "aliases": [
+        "ring doorbell"
+      ],
+      "ownerId": "amazon",
+      "category": "tech",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Amazon Basics",
+      "aliases": [
+        "amazonbasics"
+      ],
+      "ownerId": "amazon",
+      "category": "tech",
+      "verified": false,
+      "note": "Not on aboutamazon.com devices page."
+    },
+    {
+      "brand": "Google",
+      "aliases": [],
+      "ownerId": "alphabet",
+      "category": "tech",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Pixel",
+      "aliases": [
+        "google pixel"
+      ],
+      "ownerId": "alphabet",
+      "category": "tech",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Fitbit",
+      "aliases": [],
+      "ownerId": "alphabet",
+      "category": "tech",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Microsoft",
+      "aliases": [],
+      "ownerId": "microsoft",
+      "category": "tech",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Xbox",
+      "aliases": [],
+      "ownerId": "microsoft",
+      "category": "tech",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Surface",
+      "aliases": [
+        "microsoft surface"
+      ],
+      "ownerId": "microsoft",
+      "category": "tech",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Meta Quest",
+      "aliases": [
+        "oculus",
+        "oculus quest"
+      ],
+      "ownerId": "meta",
+      "category": "tech",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Netflix",
+      "aliases": [],
+      "ownerId": "netflix",
+      "category": "tech",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Disney",
+      "aliases": [],
+      "ownerId": "disney",
+      "category": "tech",
+      "verified": true,
+      "note": "Disney-branded goods are usually made by licensees."
+    },
+    {
+      "brand": "Marvel",
+      "aliases": [],
+      "ownerId": "disney",
+      "category": "tech",
+      "verified": true,
+      "note": "Marvel-branded goods are usually made by licensees."
+    },
+    {
+      "brand": "Tesla",
+      "aliases": [],
+      "ownerId": "tesla",
+      "category": "tech",
+      "verified": false,
+      "note": "tesla.com returned 403."
+    },
+    {
+      "brand": "NVIDIA",
+      "aliases": [],
+      "ownerId": "nvidia",
+      "category": "tech",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "GeForce",
+      "aliases": [],
+      "ownerId": "nvidia",
+      "category": "tech",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Ensure",
+      "aliases": [],
+      "ownerId": "abbott",
+      "category": "health",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "PediaSure",
+      "aliases": [],
+      "ownerId": "abbott",
+      "category": "health",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Similac",
+      "aliases": [],
+      "ownerId": "abbott",
+      "category": "health",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Glucerna",
+      "aliases": [],
+      "ownerId": "abbott",
+      "category": "health",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "FreeStyle Libre",
+      "aliases": [],
+      "ownerId": "abbott",
+      "category": "health",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Paxlovid",
+      "aliases": [],
+      "ownerId": "pfizer",
+      "category": "health",
+      "verified": false,
+      "note": "pfizer.com returned 403. Pfizer's old Lipitor, Norvasc and Viagra brands moved to Viatris in 2020."
+    },
+    {
+      "brand": "Marlboro",
+      "aliases": [],
+      "ownerId": "philip-morris",
+      "category": "tobacco",
+      "verified": true,
+      "note": "PMI brand outside the US; in the US the brand belongs to Altria (Philip Morris USA)."
+    },
+    {
+      "brand": "Parliament",
+      "aliases": [],
+      "ownerId": "philip-morris",
+      "category": "tobacco",
+      "verified": true,
+      "note": "PMI brand outside the US; in the US the brand belongs to Altria (Philip Morris USA)."
+    },
+    {
+      "brand": "L&M",
+      "aliases": [
+        "l & m"
+      ],
+      "ownerId": "philip-morris",
+      "category": "tobacco",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Chesterfield",
+      "aliases": [],
+      "ownerId": "philip-morris",
+      "category": "tobacco",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "IQOS",
+      "aliases": [],
+      "ownerId": "philip-morris",
+      "category": "tobacco",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "ZYN",
+      "aliases": [],
+      "ownerId": "philip-morris",
+      "category": "tobacco",
+      "verified": true,
+      "note": "Acquired with Swedish Match (2022)."
+    },
+    {
+      "brand": "NJOY",
+      "aliases": [],
+      "ownerId": "altria",
+      "category": "tobacco",
+      "verified": true,
+      "note": ""
+    },
+    {
+      "brand": "Copenhagen",
+      "aliases": [],
+      "ownerId": "altria",
+      "category": "tobacco",
+      "verified": false,
+      "note": "U.S. Smokeless Tobacco Co. (Altria) brand; not on altria.com companies page."
+    },
+    {
+      "brand": "Skoal",
+      "aliases": [],
+      "ownerId": "altria",
+      "category": "tobacco",
+      "verified": false,
+      "note": "U.S. Smokeless Tobacco Co. (Altria) brand; not on altria.com companies page."
+    },
+    {
+      "brand": "Benson & Hedges",
+      "aliases": [
+        "benson and hedges",
+        "b&h"
+      ],
+      "ownerId": "bat",
+      "category": "tobacco",
+      "verified": false,
+      "note": "BAT brand in Nigeria and most markets; in the US Benson & Hedges belongs to Altria, in the UK to JTI. bat.com returned 403."
+    },
+    {
+      "brand": "Rothmans",
+      "aliases": [],
+      "ownerId": "bat",
+      "category": "tobacco",
+      "verified": false,
+      "note": "bat.com returned 403."
+    },
+    {
+      "brand": "Dunhill",
+      "aliases": [],
+      "ownerId": "bat",
+      "category": "tobacco",
+      "verified": false,
+      "note": "BAT cigarettes; the Alfred Dunhill fashion brand is Richemont's. bat.com returned 403."
+    },
+    {
+      "brand": "Pall Mall",
+      "aliases": [],
+      "ownerId": "bat",
+      "category": "tobacco",
+      "verified": false,
+      "note": "bat.com returned 403."
+    },
+    {
+      "brand": "Lucky Strike",
+      "aliases": [],
+      "ownerId": "bat",
+      "category": "tobacco",
+      "verified": false,
+      "note": "bat.com returned 403."
+    },
+    {
+      "brand": "Newport",
+      "aliases": [],
+      "ownerId": "bat",
+      "category": "tobacco",
+      "verified": false,
+      "note": "bat.com returned 403."
+    },
+    {
+      "brand": "Vuse",
+      "aliases": [],
+      "ownerId": "bat",
+      "category": "tobacco",
+      "verified": false,
+      "note": "bat.com returned 403."
+    }
+  ]
+}
