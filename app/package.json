@@ -1,0 +1,32 @@
+{
+  "name": "aislemark-app",
+  "private": true,
+  "version": "1.0.0",
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start --dev-client",
+    "prebuild": "expo prebuild --platform android --clean",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@solana-mobile/seeker-connect-react-native": "0.2.0",
+    "@solana/kit": "^8.6.0",
+    "expo": "~58.1.3",
+    "expo-build-properties": "~58.0.12",
+    "expo-camera": "~58.0.15",
+    "expo-haptics": "~58.0.8",
+    "expo-image": "~58.0.19",
+    "expo-notifications": "~58.1.11",
+    "expo-status-bar": "~58.0.6",
+    "react": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-svg": "15.16.0"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "typescript": "~6.0.3"
+  }
+}
