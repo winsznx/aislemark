@@ -12,6 +12,8 @@ import {
   pipe,
   setTransactionMessageFeePayer,
   setTransactionMessageLifetimeUsingBlockhash,
+  type Signature,
+  signature as toSignature,
 } from '@solana/kit';
 import { SeekerConnect, SeekerConnectError, type StoredAuthorization } from '@solana-mobile/seeker-connect-react-native';
 import { DEVNET_CHAIN, DEVNET_RPC, IDENTITY_URI, MAINNET_CHAIN } from './config';
@@ -38,7 +40,7 @@ export function describeWalletError(error: unknown): string {
       case 'authorization-declined':
         return 'The wallet declined the connection.';
       case 'request-declined':
-        return 'You declined the request in the wallet. Nothing was sent.';
+        return "The wallet didn't send it. Either the request was declined, or the network refused it, for example when the wallet has no SOL for the fee.";
       case 'cancelled':
       case 'session-closed':
         return 'The wallet closed before finishing. Nothing was sent.';
@@ -89,10 +91,15 @@ export async function signAndSendBase64(transaction: string): Promise<string> {
 }
 
 const devnetRpc = createSolanaRpc(DEVNET_RPC);
+const LAMPORTS_PER_SOL = 1_000_000_000;
+/** One memo signature costs 5,000 lamports; ask for a little headroom. */
+export const DEVNET_MIN_LAMPORTS = 10_000n;
+const CONFIRM_TIMEOUT_MS = 45_000;
+const CONFIRM_POLL_MS = 1_500;
 
 /** An unsigned devnet transaction with one memo instruction, fee paid by the connected account. */
 async function memoTransaction(feePayer: Address, memo: string): Promise<Uint8Array> {
-  const { value: blockhash } = await devnetRpc.getLatestBlockhash().send();
+  const { value: blockhash } = await devnetRpc.getLatestBlockhash({ commitment: 'confirmed' }).send();
   const message = pipe(
     createTransactionMessage({ version: 'legacy' }),
     (m) => setTransactionMessageFeePayer(feePayer, m),
@@ -110,26 +117,52 @@ async function memoTransaction(feePayer: Address, memo: string): Promise<Uint8Ar
   return new Uint8Array(getTransactionEncoder().encode(compileTransaction(message)));
 }
 
+async function waitForDevnetConfirmation(signature: Signature): Promise<void> {
+  const deadline = Date.now() + CONFIRM_TIMEOUT_MS;
+  while (Date.now() < deadline) {
+    const { value } = await devnetRpc.getSignatureStatuses([signature]).send();
+    const status = value[0];
+    if (status?.err) throw new Error(`Devnet rejected the transaction: ${JSON.stringify(status.err)}`);
+    if (status?.confirmationStatus === 'confirmed' || status?.confirmationStatus === 'finalized') return;
+    await new Promise((resolve) => setTimeout(resolve, CONFIRM_POLL_MS));
+  }
+  throw new Error(`Sent, but devnet hasn't confirmed it after ${CONFIRM_TIMEOUT_MS / 1000} seconds. Look it up on Solscan: ${signature}`);
+}
+
 export interface DevnetCheck {
   account: string;
   signature: string;
-  explorerUrl: string;
 }
 
-/** Connects on devnet and signs and sends one memo transaction: the wallet-signing proof. */
-export async function devnetMemoCheck(): Promise<DevnetCheck> {
+/** Connects the wallet on devnet and returns its address and devnet balance in lamports. */
+export async function connectDevnet(): Promise<{ account: string; lamports: bigint }> {
   const account = await connect('devnet');
+  return { account, lamports: await devnetLamports(account) };
+}
+
+export async function devnetLamports(account: string): Promise<bigint> {
+  const { value } = await devnetRpc.getBalance(address(account), { commitment: 'confirmed' }).send();
+  return value;
+}
+
+/** Signs and sends one memo transaction on devnet and waits for confirmation: the wallet-signing proof. */
+export async function sendDevnetMemo(account: string): Promise<DevnetCheck> {
   const tx = await memoTransaction(address(account), `Aislemark wallet check ${new Date().toISOString()}`);
-  const [signature] = await SeekerConnect.signAndSendTransactions([tx], { commitment: 'confirmed' });
-  if (!signature) throw new Error('The wallet returned no signature');
-  const sig = getBase58Decoder().decode(signature);
-  // Leave the wallet authorized for mainnet, where purchases happen.
+  const [signatureBytes] = await SeekerConnect.signAndSendTransactions([tx], { commitment: 'confirmed' });
+  if (!signatureBytes) throw new Error('The wallet returned no signature');
+  const signature = toSignature(getBase58Decoder().decode(signatureBytes));
+  await waitForDevnetConfirmation(signature);
+  await leaveDevnet();
+  return { account, signature };
+}
+
+/** Purchases happen on mainnet: drop the devnet authorization once the check is over. */
+export async function leaveDevnet(): Promise<void> {
+  if (configuredFor !== 'devnet') return;
   await SeekerConnect.disconnect();
   configuredFor = null;
-  return { account, signature: sig, explorerUrl: `https://solscan.io/tx/${sig}?cluster=devnet` };
 }
 
-export async function devnetBalanceSol(account: string): Promise<number> {
-  const { value } = await devnetRpc.getBalance(address(account)).send();
-  return Number(value) / 1e9;
+export function formatSol(lamports: bigint): string {
+  return `${(Number(lamports) / LAMPORTS_PER_SOL).toLocaleString('en-US', { maximumFractionDigits: 6 })} SOL`;
 }
