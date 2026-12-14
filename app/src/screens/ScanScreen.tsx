@@ -113,7 +113,7 @@ export function ScanScreen() {
             value={query}
             onChangeText={setQuery}
             onSubmitEditing={search}
-            placeholder="No product in hand? Type a brand: Milo, Pepsi, Oral-B"
+            placeholder="No product? Type a brand or barcode"
             placeholderTextColor={COLORS.inkSoft}
             returnKeyType="search"
             autoCorrect={false}

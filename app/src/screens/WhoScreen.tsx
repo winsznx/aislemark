@@ -19,8 +19,12 @@ const SOURCE_NAMES: Record<string, string> = {
   'open-products-facts': 'Open Products Facts',
 };
 
-export function WhoScreen({ barcode, query }: { barcode: string | null; query: string | null }) {
+const TYPED_BARCODE = /^\d{8,14}$/;
+
+export function WhoScreen({ barcode: scanned, query }: { barcode: string | null; query: string | null }) {
   const nav = useNav();
+  const typed = query?.trim() ?? '';
+  const barcode = scanned ?? (TYPED_BARCODE.test(typed) ? typed : null);
   const [state, setState] = useState<State>({ kind: 'loading' });
   const [attempt, setAttempt] = useState(0);
 
@@ -145,7 +149,7 @@ function BarcodeView({ result, onOpen }: { result: BarcodeResult; onOpen: OpenSh
               value={search}
               onChangeText={setSearch}
               onSubmitEditing={() => search.trim().length >= 2 && nav.push({ name: 'who', barcode: null, query: search.trim() })}
-              placeholder="Brand or company"
+              placeholder="Brand, company or barcode"
               placeholderTextColor={COLORS.inkSoft}
               style={styles.input}
               returnKeyType="search"
