@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aislemark</title>
+<meta name="description" content="Scan the Coke in your hand and own $5 of Coca-Cola on Solana, at an honest price.">
+<link rel="icon" href="/icon.png">
+<style>
+  @font-face { font-family: "Barlow Condensed"; font-weight: 700; src: url(/fonts/BarlowCondensed-Bold.ttf) format("truetype"); font-display: swap; }
+  @font-face { font-family: "Barlow Condensed"; font-weight: 600; src: url(/fonts/BarlowCondensed-SemiBold.ttf) format("truetype"); font-display: swap; }
+  @font-face { font-family: "Barlow"; font-weight: 400; src: url(/fonts/Barlow-Regular.ttf) format("truetype"); font-display: swap; }
+  @font-face { font-family: "Barlow"; font-weight: 600; src: url(/fonts/Barlow-SemiBold.ttf) format("truetype"); font-display: swap; }
+  :root {
+    --shelf: #F2F5F3; --paper: #FFFFFF; --ink: #1B2420; --ink-soft: #56625C; --rule: #D5DDD8;
+    --tag: #FFD23F; --tag-ink: #2A2207; --aisle: #0E7A4D; --aisle-soft: #DCEFE5; --markup: #C8322B;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--shelf); color: var(--ink); font: 400 18px/1.55 Barlow, system-ui, sans-serif; }
+  a { color: var(--aisle); }
+  a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  .strip { background: var(--tag); color: var(--tag-ink); font: 600 18px/1 "Barlow Condensed", sans-serif; padding: 12px 0; }
+  .strip .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  header { padding: 56px 0 24px; display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: center; }
+  h1 { font: 700 clamp(44px, 7vw, 84px)/0.95 "Barlow Condensed", sans-serif; margin: 0 0 20px; letter-spacing: -0.5px; }
+  .lede { font-size: 21px; max-width: 34ch; margin: 0 0 28px; }
+  .cta { display: inline-flex; align-items: center; height: 56px; padding: 0 28px; background: var(--ink); color: var(--paper); border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 18px; }
+  .cta-note { display: block; color: var(--ink-soft); font-size: 15px; margin-top: 10px; }
+  .tag { position: relative; background: var(--tag); color: var(--tag-ink); border-radius: 4px; padding: 22px 24px 22px 40px; }
+  .tag::before { content: ""; position: absolute; left: 14px; top: 50%; width: 14px; height: 14px; margin-top: -7px; border-radius: 50%; background: var(--shelf); }
+  .tag .who { font: 600 18px/1.2 "Barlow Condensed", sans-serif; }
+  .tag .price { font: 700 64px/1 "Barlow Condensed", sans-serif; margin: 6px 0 4px; }
+  .tag .line { font: 700 26px/1.1 "Barlow Condensed", sans-serif; }
+  .tag .meta { font-size: 14px; margin-top: 10px; }
+  .tag.loading .price { color: rgba(42,34,7,.35); }
+  section { padding: 48px 0; border-top: 1px solid var(--rule); }
+  h2 { font: 700 40px/1 "Barlow Condensed", sans-serif; margin: 0 0 20px; }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; list-style: none; padding: 0; margin: 0; counter-reset: step; }
+  .steps li { background: var(--paper); border-radius: 6px; padding: 20px; counter-increment: step; }
+  .steps li::before { content: counter(step); font: 700 40px/1 "Barlow Condensed", sans-serif; color: var(--tag-ink); background: var(--tag); display: inline-block; padding: 2px 12px; border-radius: 3px; margin-bottom: 12px; }
+  .steps h3 { font: 700 24px/1.1 "Barlow Condensed", sans-serif; margin: 0 0 6px; }
+  .steps p { margin: 0; font-size: 16px; color: var(--ink-soft); }
+  .try { display: flex; gap: 8px; max-width: 560px; }
+  .try input { flex: 1; height: 54px; border: 1px solid var(--rule); border-radius: 6px; padding: 0 14px; font: inherit; background: var(--paper); }
+  .try button { height: 54px; padding: 0 22px; border: 0; border-radius: 6px; background: var(--ink); color: var(--paper); font: 600 17px Barlow, sans-serif; cursor: pointer; }
+  #results { margin-top: 20px; display: grid; gap: 12px; max-width: 720px; }
+  .result { background: var(--paper); border-radius: 6px; padding: 16px 18px; }
+  .result .chain { font: 700 26px/1.15 "Barlow Condensed", sans-serif; }
+  .result .tk { background: var(--tag); color: var(--tag-ink); padding: 0 8px; border-radius: 3px; margin-left: 6px; }
+  .result p { margin: 6px 0 0; font-size: 16px; color: var(--ink-soft); }
+  .result table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 15px; }
+  .result th { text-align: left; font-weight: 600; color: var(--ink-soft); padding: 4px 0; border-bottom: 1px solid var(--rule); }
+  .result td { padding: 6px 0; border-bottom: 1px solid var(--rule); }
+  .result td.num, .result th.num { text-align: right; }
+  .up { color: var(--aisle); } .down { color: var(--markup); }
+  .fine { font-size: 15px; color: var(--ink-soft); max-width: 70ch; }
+  footer { padding: 32px 0 56px; font-size: 15px; color: var(--ink-soft); border-top: 1px solid var(--rule); }
+  @media (max-width: 760px) {
+    header { grid-template-columns: 1fr; gap: 28px; padding-top: 32px; }
+    .steps { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="strip"><div class="wrap"><span id="market">US market status loading</span><span>Data by CoinGecko API</span></div></div>
+<main class="wrap">
+  <header>
+    <div>
+      <h1>Scan the Coke in your hand. Buy $5 of Coca-Cola, tokenized.</h1>
+      <p class="lede">Aislemark reads a product's barcode, finds the listed company behind the brand, and buys its tokenized share on Solana from USDC, priced against the real share.</p>
+      <a class="cta" href="/aislemark.apk" id="apk">Download the Android app</a>
+      <span class="cta-note">Signed APK for Android 7 and up. Browse without a wallet; buying needs a Solana wallet such as Seed Vault, Phantom or Solflare.</span>
+    </div>
+    <div class="tag loading" id="tag" aria-live="polite">
+      <div class="who">Coca-Cola, KO, cheapest issuer on Solana</div>
+      <div class="price" id="tag-price">$00.00</div>
+      <div class="line" id="tag-line">Pricing every issuer on Solana</div>
+      <div class="meta" id="tag-meta">Live from CoinGecko and Jupiter</div>
+    </div>
+  </header>
+
+  <section>
+    <h2>Three steps in the aisle</h2>
+    <ol class="steps">
+      <li><h3>Scan</h3><p>Point the camera at a barcode. Open Food Facts names the product, and a hand-checked table of 383 brands names the company.</p></li>
+      <li><h3>Compare</h3><p>Every issuer's token on Solana, xStocks, Ondo and more, priced for $5, $50 and $500 against the share's perp index on CoinGecko.</p></li>
+      <li><h3>Buy</h3><p>The cheapest route, one Jupiter swap from USDC, one signature in your wallet. The receipt is read back from Solana.</p></li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Try it here, no phone needed</h2>
+    <form class="try" id="try">
+      <input id="q" name="q" placeholder="A brand: Sprite, Oral-B, Milo, Guinness" autocomplete="off" aria-label="Brand or company">
+      <button type="submit">Find</button>
+    </form>
+    <div id="results" aria-live="polite"></div>
+    <p class="fine">Tokenized stocks track a share's price. They are not shares and carry no shareholder rights. Each issuer's terms say who may hold them, and US persons are excluded.</p>
+  </section>
+</main>
+<footer><div class="wrap">Data by CoinGecko API. Swaps by Jupiter. Built for the Long Tail hackathon, Seeker Mobile Apps track.</div></footer>
+<script>
+const fmt = (n) => n >= 1000 ? `$${Math.round(n).toLocaleString('en-US')}` : `$${n.toFixed(2)}`;
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+
+async function getJson(path) {
+  const r = await fetch(`/api${path}`);
+  const body = await r.json().catch(() => null);
+  if (!r.ok) throw new Error(body?.error ?? `HTTP ${r.status}`);
+  return body;
+}
+
+function marketText(m) {
+  const mins = m.minutesToChange, h = Math.floor(mins / 60), d = Math.floor(h / 24);
+  const span = d > 0 ? `${d}d ${h % 24}h` : h > 0 ? `${h}h ${mins % 60}m` : `${mins}m`;
+  if (m.open) return `US market: open, closes in ${span}`;
+  const lagos = new Date(new Date(m.nextOpen).getTime() + 3600e3).toISOString().slice(11, 16);
+  return `US market: closed, opens in ${span} (${lagos} Lagos)`;
+}
+
+function costCell(row, size) {
+  const c = row.costs.find((x) => x.usd === size);
+  if (!c || c.premiumPct == null) return '<td class="num">none</td>';
+  const cls = c.premiumPct > 2 ? 'down' : c.premiumPct <= 0.5 ? 'up' : '';
+  return `<td class="num ${cls}">${c.premiumPct >= 0 ? '+' : ''}${c.premiumPct.toFixed(2)}%</td>`;
+}
+
+function shareTable(view) {
+  const rows = view.issuers.map((r) => `<tr><td><strong>${esc(r.symbol)}</strong> ${esc(r.terms.name)}${r.jupiter !== 'tradable' ? ' <span class="down">(not on Jupiter)</span>' : ''}</td>${costCell(r, 5)}${costCell(r, 50)}${costCell(r, 500)}</tr>`).join('');
+  return `<table><thead><tr><th>Token</th><th class="num">$5</th><th class="num">$50</th><th class="num">$500</th></tr></thead><tbody>${rows}</tbody></table>`;
+}
+
+async function loadTag() {
+  try {
+    const [m, view] = await Promise.all([getJson('/market'), getJson('/share/coca-cola')]);
+    document.getElementById('market').textContent = marketText(m);
+    const best = view.issuers.find((i) => i.coinId === view.best?.coinId);
+    const cost = best?.costs.find((c) => c.usd === 5);
+    document.getElementById('tag').classList.remove('loading');
+    document.getElementById('tag-price').textContent = cost ? fmt(cost.executablePrice) : 'No route';
+    document.getElementById('tag-line').textContent = view.referenceWarning ? 'Prices disagree right now' : (view.headline ?? 'No Solana price');
+    document.getElementById('tag-meta').textContent = view.reference ? `${view.reference.label}. ₦${Math.round((cost?.executablePrice ?? 0) * (view.fx?.ngnPerUsd ?? 0)).toLocaleString('en-US')} per token.` : 'No reference price';
+  } catch (e) {
+    document.getElementById('tag-line').textContent = `Live price unavailable: ${e.message}`;
+  }
+}
+
+document.getElementById('try').addEventListener('submit', async (ev) => {
+  ev.preventDefault();
+  const q = document.getElementById('q').value.trim();
+  const out = document.getElementById('results');
+  if (q.length < 2) return;
+  out.innerHTML = '<div class="result"><p>Searching…</p></div>';
+  try {
+    const res = await getJson(`/search?q=${encodeURIComponent(q)}`);
+    if (!res.brands.length && !res.rwas.length) { out.innerHTML = `<div class="result"><p>Nothing matches “${esc(q)}”. Try the brand on the pack.</p></div>`; return; }
+    const first = res.brands[0];
+    const rwaId = first?.owner.rwaId ?? res.rwas[0]?.id;
+    let html = res.brands.slice(0, 3).map((b) => `<div class="result"><div class="chain">${esc(b.brand ?? b.owner.name)} → ${esc(b.owner.name)}${b.owner.ticker ? `<span class="tk">${esc(b.owner.ticker)}</span>` : ''}</div><p>${esc(b.verdict.message)}</p></div>`).join('');
+    out.innerHTML = html;
+    if (rwaId && (!first || first.verdict.kind === 'matched')) {
+      const view = await getJson(`/share/${encodeURIComponent(rwaId)}`);
+      html += `<div class="result"><div class="chain">${esc(view.rwa.name)} on Solana</div><p>${esc(view.referenceWarning ?? view.headline ?? 'No Solana issuer can be bought through Jupiter right now.')}</p>${view.issuers.length ? shareTable(view) : '<p>No issuer has put this share on Solana yet.</p>'}<p>${esc(view.best?.reason ?? '')}</p><p>Data by CoinGecko API</p></div>`;
+      out.innerHTML = html;
+    }
+  } catch (e) {
+    out.innerHTML = `<div class="result"><p class="down">${esc(e.message)}</p></div>`;
+  }
+});
+
+loadTag();
+</script>
+</body>
+</html>

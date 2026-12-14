@@ -66,7 +66,7 @@ export function ScanScreen() {
           />
         ) : null}
         <View style={styles.overlay} pointerEvents="box-none">
-          <Text style={styles.pitch}>Scan what's in your hand.{'\n'}See who makes it. Own $5 of them.</Text>
+          <Text style={styles.pitch}>Scan what's in your hand.{'\n'}See who makes it. Buy $5 of their stock, tokenized.</Text>
           {cameraReady ? (
             <View style={styles.reticle} accessibilityLabel="Barcode frame">
               <View style={[styles.corner, styles.tl]} />

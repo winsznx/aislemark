@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "rewrites": [{ "source": "/api/:path*", "destination": "http://158.220.85.120:8801/:path*" }],
+  "headers": [
+    {
+      "source": "/aislemark.apk",
+      "headers": [
+        { "key": "Content-Type", "value": "application/vnd.android.package-archive" },
+        { "key": "Content-Disposition", "value": "attachment; filename=\"aislemark.apk\"" }
+      ]
+    }
+  ]
+}
