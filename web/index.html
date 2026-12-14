@@ -121,7 +121,7 @@ function marketText(m) {
 
 function costCell(row, size) {
   const c = row.costs.find((x) => x.usd === size);
-  if (!c || c.premiumPct == null) return '<td class="num">none</td>';
+  if (!c || c.premiumPct == null) return '<td class="num">no route</td>';
   const cls = c.premiumPct > 2 ? 'down' : c.premiumPct <= 0.5 ? 'up' : '';
   return `<td class="num ${cls}">${c.premiumPct >= 0 ? '+' : ''}${c.premiumPct.toFixed(2)}%</td>`;
 }
