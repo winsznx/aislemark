@@ -1,22 +1,10 @@
 import { StyleSheet, Text, View } from 'react-native';
 import type { IssuerRow } from '../lib/api';
-import { COLORS, FONTS, SPACE, compactUsd, usd } from '../theme';
+import { poolLine, statusLine } from '../lib/format';
+import { COLORS, FONTS, SPACE, usd } from '../theme';
 import { Link } from './ui';
 
 const SIZES = [5, 50, 500] as const;
-
-function statusLine(row: IssuerRow): string | null {
-  switch (row.jupiter) {
-    case 'tradable':
-      return null;
-    case 'not-tradable':
-      return "Can't be bought through Jupiter";
-    case 'no-route':
-      return 'No Jupiter route from USDC right now';
-    default:
-      return row.jupiterNote ? `No quote: ${row.jupiterNote}` : 'No quote right now';
-  }
-}
 
 export function IssuerTable({ issuers, bestCoinId }: { issuers: IssuerRow[]; bestCoinId: string | null }) {
   if (!issuers.length) {
@@ -78,23 +66,6 @@ export function IssuerTable({ issuers, bestCoinId }: { issuers: IssuerRow[]; bes
       <Text style={styles.footnote}>Each size shows the premium over the real share and what it costs you in dollars, network charge included.</Text>
     </View>
   );
-}
-
-const DEX_ACRONYMS = new Set(['amm', 'clmm', 'cpmm', 'dlmm', 'v2', 'v3']);
-
-function dexName(id: string): string {
-  return id
-    .split('-')
-    .map((word) => (DEX_ACRONYMS.has(word) ? word.toUpperCase() : word.charAt(0).toUpperCase() + word.slice(1)))
-    .join(' ');
-}
-
-function poolLine(row: IssuerRow): string {
-  if (!row.topPool && !row.liquidityUsd) return 'No Solana pool tracked by CoinGecko';
-  const parts = [row.liquidityUsd != null ? `Pool liquidity ${compactUsd(row.liquidityUsd)}` : 'Pool liquidity unknown'];
-  if (row.uniqueTraders24h != null) parts.push(`${row.uniqueTraders24h} traders in 24h`);
-  const line = parts.join(', ');
-  return row.topPool?.dex ? `${line} on ${dexName(row.topPool.dex)}` : line;
 }
 
 const styles = StyleSheet.create({

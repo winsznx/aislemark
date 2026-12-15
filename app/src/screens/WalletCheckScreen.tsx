@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react';
 import { Linking, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { Button, Note, Screen } from '../components/ui';
+import { formatSol } from '../lib/format';
 import { type DevnetProof, readDevnetProof, saveDevnetProof } from '../lib/storage';
-import { connectDevnet, DEVNET_MIN_LAMPORTS, devnetLamports, describeWalletError, formatSol, leaveDevnet, sendDevnetMemo } from '../lib/wallet';
+import { connectDevnet, DEVNET_MIN_LAMPORTS, devnetLamports, describeWalletError, leaveDevnet, sendDevnetMemo } from '../lib/wallet';
 import { COLORS, FONTS, SPACE } from '../theme';
 
 const FAUCET_URL = 'https://faucet.solana.com';

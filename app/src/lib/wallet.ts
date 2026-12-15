@@ -91,7 +91,6 @@ export async function signAndSendBase64(transaction: string): Promise<string> {
 }
 
 const devnetRpc = createSolanaRpc(DEVNET_RPC);
-const LAMPORTS_PER_SOL = 1_000_000_000;
 /** One memo signature costs 5,000 lamports; ask for a little headroom. */
 export const DEVNET_MIN_LAMPORTS = 10_000n;
 const CONFIRM_TIMEOUT_MS = 45_000;
@@ -163,6 +162,3 @@ export async function leaveDevnet(): Promise<void> {
   configuredFor = null;
 }
 
-export function formatSol(lamports: bigint): string {
-  return `${(Number(lamports) / LAMPORTS_PER_SOL).toLocaleString('en-US', { maximumFractionDigits: 6 })} SOL`;
-}

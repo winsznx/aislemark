@@ -3,6 +3,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { Button, ErrorState, Link, Loading, Note, Screen } from '../components/ui';
 import { api, type BarcodeResult, type OwnerView, type SearchResult } from '../lib/api';
+import { isTypedBarcode } from '../lib/format';
 import { rememberScan } from '../lib/storage';
 import { useNav } from '../nav';
 import { COLORS, FONTS, SPACE } from '../theme';
@@ -19,12 +20,11 @@ const SOURCE_NAMES: Record<string, string> = {
   'open-products-facts': 'Open Products Facts',
 };
 
-const TYPED_BARCODE = /^\d{8,14}$/;
 
 export function WhoScreen({ barcode: scanned, query }: { barcode: string | null; query: string | null }) {
   const nav = useNav();
   const typed = query?.trim() ?? '';
-  const barcode = scanned ?? (TYPED_BARCODE.test(typed) ? typed : null);
+  const barcode = scanned ?? (isTypedBarcode(typed) ? typed : null);
   const [state, setState] = useState<State>({ kind: 'loading' });
   const [attempt, setAttempt] = useState(0);
 
