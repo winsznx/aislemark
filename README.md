@@ -1,9 +1,15 @@
 # Aislemark
 
+[![CI](https://github.com/winsznx/aislemark/actions/workflows/ci.yml/badge.svg)](https://github.com/winsznx/aislemark/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-0E7A4D.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/winsznx/aislemark?color=FFD23F&label=APK)](https://github.com/winsznx/aislemark/releases/latest)
+[![Demo video](https://img.shields.io/badge/demo-YouTube-C8322B.svg)](https://youtu.be/5qBVoFShF-I)
+
 You're in a Lagos supermarket holding a can of Coke. The company that made it trades in New York, through brokers built for people who live in the US and Europe. Aislemark is an Android app for that moment. Scan the barcode, see the company behind the product and what its share costs right now, and buy $5 of a token that tracks it, from USDC, in one wallet signature.
 
 - Live site and in-browser search: https://aislemark.vercel.app
-- Android APK: https://aislemark.vercel.app/aislemark.apk
+- Demo video (2 min): https://youtu.be/5qBVoFShF-I
+- Android APK: https://aislemark.vercel.app/aislemark.apk, also attached to the [latest release](https://github.com/winsznx/aislemark/releases/latest) with its SHA-256
 - API: https://aislemark.vercel.app/api/health
 - Source: https://github.com/winsznx/aislemark
 
@@ -30,6 +36,39 @@ You never own the share. The tokens track its price and are issued by third part
 - In a browser: https://aislemark.vercel.app. Search "coke", "pepsi" or "nike" and you get the live issuer table from the same API the app uses.
 - On Android: install the APK and use it without a wallet. Scan, search, the share screen, quotes and the reminder all work with no wallet connected. The wallet is only asked for at "Buy".
 - Barcodes to type in the app's search box if you have no product at hand: 5449000297280 (Coca-Cola), 6151100150226 (Pepsi), 10340006 (Mountain Dew), 5010162000164 (Malta Guinness, Diageo).
+
+## How it fits together
+
+```mermaid
+flowchart LR
+  subgraph Phone["Android app (Expo, React Native)"]
+    Scan[Scan or search] --> Who[Who makes this]
+    Who --> Share[The share]
+    Share --> Buy[Buy]
+    Buy --> Receipt[Receipt]
+  end
+  Wallet["Wallet app<br/>(Seeker Connect over MWA)"]
+  subgraph Server["API (Bun + Hono, SQLite cache)"]
+    Barcode[barcode and brand lookup]
+    Pricing[pricing and premium]
+    Swap[Jupiter swap builder]
+    Chain[receipt and holdings reader]
+  end
+  OFF[Open Food Facts]
+  CG[CoinGecko API<br/>GeckoTerminal fallback]
+  JUP[Jupiter]
+  SOL[Solana RPC]
+
+  Phone -- "aislemark.vercel.app/api" --> Server
+  Barcode --> OFF
+  Pricing --> CG
+  Swap --> JUP
+  Chain --> SOL
+  Buy -- "unsigned transaction" --> Wallet
+  Wallet -- "signed and sent" --> SOL
+```
+
+The server never holds a key. It builds the swap for the user's address, the phone hands it to the wallet, and the wallet signs and sends it.
 
 ## How CoinGecko API is used
 
@@ -101,7 +140,6 @@ API (Bun 1.4+):
 cd api
 cp ../.env.example .env   # add a CoinGecko key if you have one
 bun install
-bun test
 bun src/server.ts         # http://localhost:8801/health
 ```
 
@@ -118,16 +156,29 @@ bunx expo run:android            # debug build on a device or emulator
 
 Environment variables are listed in [.env.example](.env.example).
 
+### Tests
+
+```sh
+(cd api && bun run typecheck && bun test)   # premium maths, perp index reference, NYSE calendar, brand table
+(cd app && bun run typecheck && bun test)   # formatters, typed-barcode detection, issuer row text
+```
+
+CI runs both on every push to `master` and on pull requests.
+
 ## Layout
 
 ```
-api/      Hono on Bun: CoinGecko client, barcode lookup, pricing, Jupiter, receipts. SQLite cache and scan log.
-app/      Expo React Native app for Android.
-shared/   NYSE calendar used by both.
-data/     Brand-to-company table, with a source URL per company.
-web/      Landing page on Vercel, proxies /api to the backend.
-scripts/  APK build and API deploy.
-docs/     Barcode hit rate, screenshots.
+api/        Hono on Bun: CoinGecko client, barcode lookup, pricing, Jupiter, receipts. SQLite cache and scan log.
+  test/     bun tests for pricing, the NYSE calendar and the brand table.
+app/        Expo React Native app for Android.
+  src/lib/  API client, wallet (Seeker Connect), reminders, storage, formatters.
+  test/     bun tests for the pure app logic.
+shared/     NYSE calendar used by both.
+data/       Brand-to-company table, with a source URL per company.
+web/        Landing page on Vercel, proxies /api to the backend.
+scripts/    APK build and API deploy.
+docs/       Barcode hit rate, screenshots.
+.github/    CI: typecheck and tests for api and app.
 ```
 
 ## Status
@@ -136,7 +187,7 @@ As of 14 December 2026.
 
 Working and tested:
 
-- The API is live at https://aislemark.vercel.app/api, on a small VPS behind a Vercel rewrite. It runs on the keyless CoinGecko tier, so there are no keys yet. `bun test` passes 19 tests.
+- The API is live at https://aislemark.vercel.app/api, on a small VPS behind a Vercel rewrite. It runs on the keyless CoinGecko tier, so there are no keys yet. 30 tests pass (19 in the API, 11 in the app).
 - The release APK (33.3 MB, signed with the project's release key) installs and runs on an Android 16 emulator. Scan, typed barcode lookup, brand search, Who makes this (US-listed, not US-listed, private and unknown brands), The share, Buy quotes, the no-USDC state and My aisle all work against live data.
 - The market-open reminder was scheduled as an exact alarm for 15:30 Lagos. It fired at 15:30:00 when the emulator clock was moved forward, and tapping it opened the KO share screen.
 - Mobile Wallet Adapter on the emulator with Solana Mobile's Fake Wallet: the wallet verifies the app against assetlinks.json ("Verification successful"), and connect, authorize and sign all work on devnet and mainnet.
@@ -147,3 +198,11 @@ Not done yet:
 - No real purchase yet, so the Receipt screen and a bought My aisle tile haven't been seen with a real transaction. The first mainnet buy waits for the owner to agree the amounts.
 - The camera hasn't scanned a real product. The emulator has no camera feed. The scanner is expo-camera with ML Kit, set to EAN-13, EAN-8, UPC-A and UPC-E.
 - No tests on a physical phone or with outside testers yet.
+
+## Security
+
+The app and the API never see a private key. Swaps are built for the connected address and signed in the user's own wallet. To report a problem, see [SECURITY.md](SECURITY.md).
+
+## License
+
+[MIT](LICENSE). Data by CoinGecko API. Product data from Open Food Facts (ODbL). Swaps by Jupiter.
