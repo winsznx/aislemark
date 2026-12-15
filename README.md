@@ -9,6 +9,7 @@ You're in a Lagos supermarket holding a can of Coke. The company that made it tr
 
 - Live site and in-browser search: https://aislemark.vercel.app
 - Demo video (2 min): https://youtu.be/5qBVoFShF-I
+- Launch thread on X: https://x.com/winsznlabs/status/2132985392789946489
 - Android APK: https://aislemark.vercel.app/aislemark.apk, also attached to the [latest release](https://github.com/winsznx/aislemark/releases/latest) with its SHA-256
 - API: https://aislemark.vercel.app/api/health
 - Source: https://github.com/winsznx/aislemark
